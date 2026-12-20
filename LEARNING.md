@@ -19,7 +19,7 @@
 - Sources: The Perfect Website For Any Budget (https://designlabnj.com/pricing/); Social Media Pricing (https://webfx.com/social-media/pricing)
 
 ## 2026-12-20 18:08 ET · Motion, sound and storytelling for 15-second videos
-- Finding: Meta's write-up of Toluna research on Reels ads says ads that pair speech with music, and that carry the message in both sound and visuals, were about twice as likely to land in the top fifth for brand interest. Showing brand and message within five seconds also helped.
+- Finding: Meta's write-up of Toluna research on Reels ads says ads pairing speech with music were about twice as likely to land in the top fifth for brand interest. Showing brand and message within five seconds also helped.
 - Why it matters for JDX: Our Reels use music and on-screen text only; a spoken line is untested.
-- Try this: Make one Reel with a short voiced hook over Jesse's music pick and compare retention (possible BRAND.md craft-rule addition).
+- Try this: Make one Reel with a short voiced hook over Jesse's music pick and compare retention (possible BRAND.md addition).
 - Sources: Deconstructing the Power of Reels (https://business.meta.com/news/reels-creative-strategies/); Three tips for Reels ads creative optimization (https://business.meta.com/news/three-tips-for-reels-ads-creative-optimization/)
