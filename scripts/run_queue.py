@@ -30,14 +30,14 @@ def post(it):
         elif kind == "STORY":
             mid = graph.publish("STORIES", it["url"], "")
         else:
-            audio = None
-            if kind == "REELS" and it.get("audio_query"):
+            audio = {"audio_id": it["audio_id"]} if kind == "REELS" and it.get("audio_id") else None
+            if kind == "REELS" and not audio and it.get("audio_query"):
                 try:
                     hits = graph.search_audio(it["audio_query"], limit=1)
-                    audio = {"audio_id": hits[0]["id"]} if hits else None
+                    audio = {"audio_id": hits[0].get("audio_id") or hits[0]["id"]} if hits else None
                 except Exception as e:
                     print("Music lookup failed, posting without:", e)
-            mid = graph.publish(kind, it["url"], cap, audio=audio)
+            mid = graph.publish(kind, it["url"], cap, audio=audio, cover_url=it.get("cover_url"))
         if it.get("story_url") and kind != "STORY":
             try:
                 print("Story:", graph.publish("STORIES", it["story_url"], ""))
