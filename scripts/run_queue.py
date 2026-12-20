@@ -31,6 +31,8 @@ def post(it):
             mid = graph.publish("STORIES", it["url"], "")
         else:
             audio = {"audio_id": it["audio_id"]} if kind == "REELS" and it.get("audio_id") else None
+            if audio:  # mix levels: Instagram music vs the video's own sound effects (0-100)
+                audio.update({k: it[k] for k in ("audio_volume", "video_volume") if k in it})
             if kind == "REELS" and not audio and it.get("audio_query"):
                 try:
                     hits = graph.search_audio(it["audio_query"], limit=1)
