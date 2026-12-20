@@ -1,0 +1,21 @@
+name: JDX post now
+on:
+  push:
+    paths: ['now/*.json']
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Send new posts to Make
+        env:
+          MAKE_PUBLISH_URL: ${{ secrets.MAKE_PUBLISH_URL }}
+        run: |
+          if [ -z "$MAKE_PUBLISH_URL" ]; then echo "::error::MAKE_PUBLISH_URL secret is not set"; exit 1; fi
+          for f in $(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'now/*.json'); do
+            echo "Posting $f"
+            code=$(curl -sS -o resp.txt -w '%{http_code}' -X POST -H 'Content-Type: application/json' --data-binary @"$f" --max-time 180 "$MAKE_PUBLISH_URL")
+            echo "HTTP $code: $(cat resp.txt)"
+            [ "$code" = "200" ] || exit 1
+          done
