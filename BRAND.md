@@ -35,6 +35,12 @@ How JDX Group posts look, sound and behave. Read this before making any post, Re
 - One idea per post. Few words. If a word can go, it goes.
 - Reels: 1080x1920, 30 fps, 12 to 16 seconds, cover frame chosen on purpose, Instagram library music picked by Jesse or from his earlier picks.
 
+## Every post must pass these three checks (added Dec 20, 2026 after auditing our first week)
+- **Hook in the first second.** A line of text is on screen at frame one and says why to keep watching. It is a question or a tension the owner feels ("Someone just searched for a barber near you. Did they find you?"), never a title. No slow scene-setting before it.
+- **Something local on screen.** Name a real town or area we serve (Somerville, Raritan, Branchburg, Red Bank, Atlantic Highlands) in the caption and tag the location. Never name or critique a real business without its say-so.
+- **A reason to follow, not just like.** Posts belong to a repeating series on a fixed day so people know what comes next. One-off demos are the exception.
+- Before a Reel is shown for approval, do a retention pass: go through it second by second, find where a viewer would swipe, and cut or tighten it.
+
 ## How we get work without pitching
 - Be seen daily in local feeds. Comment on local shops' posts with something specific and real. No pitch, no link.
 - The profile does the selling: sample designs, the try-your-name demo, plain prices.
