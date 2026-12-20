@@ -2,6 +2,7 @@ name: JDX outreach lookup
 on:
   push:
     paths: ["outreach/accounts.txt"]
+  workflow_dispatch:
 permissions: { contents: write }
 jobs:
   lookup:

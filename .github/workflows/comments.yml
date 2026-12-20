@@ -1,0 +1,27 @@
+name: JDX comments
+on:
+  workflow_dispatch:
+    inputs:
+      job: { description: "list or reply", required: true, default: "list" }
+      payload: { description: "JSON array of replies (for reply)", required: false, default: "" }
+permissions: { contents: write }
+concurrency: { group: jdx-comments, cancel-in-progress: false }
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Run
+        env:
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          PAYLOAD: ${{ inputs.payload }}
+          JOB: ${{ inputs.job }}
+        run: |
+          case "$JOB" in list|reply) python scripts/comments.py "$JOB" ;; *) echo "unknown job"; exit 1 ;; esac
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "JDX Group"; git config user.email "admin@jdxstudio.com"
+          git add state && git diff --cached --quiet || (git commit -qm "Record comment replies" && git pull -q --rebase origin main && git push -q origin HEAD)

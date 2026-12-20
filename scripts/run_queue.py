@@ -1,6 +1,6 @@
 """Post every due item in queue/*.json to @jdx_group, then record it in state/posted.json.
 Item: {"when": "2026-12-21T09:07" (New York time; omit = now), "kind": "IMAGE"|"CAROUSEL"|"REELS"|"STORY",
-       "url": "...", "urls": [...], "caption": "...", "story_url": "9:16 image or video also shared to the Story",
+       "url": "...", "urls": [...], "caption": "...", "story_url": "9:16 image or video also shared to the Story", "first_comment": "optional question posted by us under the post",
        "audio_query": "optional Instagram music search for a Reel"}
 Uses the direct Instagram API when it is set up; otherwise falls back to Make (no Stories or music there)."""
 import datetime, json, os, pathlib, sys, urllib.request, zoneinfo
@@ -40,6 +40,11 @@ def post(it):
                 except Exception as e:
                     print("Music lookup failed, posting without:", e)
             mid = graph.publish(kind, it["url"], cap, audio=audio, cover_url=it.get("cover_url"))
+        if it.get("first_comment") and kind != "STORY":  # a question from us gets the thread started
+            try:
+                graph.call("POST", f"{mid}/comments", message=it["first_comment"]); print("First comment added")
+            except Exception as e:
+                print("First comment skipped:", str(e)[:150])
         if it.get("story_url") and kind != "STORY":
             try:
                 print("Story:", graph.publish("STORIES", it["story_url"], ""))
