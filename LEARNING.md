@@ -42,3 +42,9 @@
 - Why it matters for JDX: Owners are held back by complexity more than price.
 - Try this: Make a plain statement post, "You run the shop. We handle the technical part." Cut jargon from the Care plan page.
 - Sources: Who Owns Marketing in a Small Business? (https://www.brightlocal.com/research/smb-report-who-owns-marketing/); 2026 Report on Employer Firms (https://www.fedsmallbusiness.org/2026-report-on-employer-firms)
+
+## 2026-12-21 12:08 ET · Instagram and short-video craft
+- Finding: Instagram's trial reels go to non-followers first and stay off the grid. After about a day they show views, likes, comments and shares, and can be shared with everyone by hand or automatically.
+- Why it matters for JDX: Hooks can be compared on strangers before one version reaches local followers.
+- Try this: With Jesse's yes, post two cuts of one Reel as trials with different first-second hook lines and keep the stronger one; confirm the account is eligible first (possible BRAND.md learning-loop addition).
+- Sources: Trial reels: Try content with non-followers first (https://creators.instagram.com/blog/instagram-trial-reels); Test Content With Non-Followers Using Trial Reels (https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first/)
