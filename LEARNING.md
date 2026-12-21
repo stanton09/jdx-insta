@@ -38,7 +38,7 @@
 
 
 ## 2026-12-21 10:08 ET · What small local businesses struggle with online
-- Finding: BrightLocal's October 2026 survey of about 1,000 US local business owners found the top barrier to doing more marketing was that it feels too technical (28%), ahead of time (23%) and budget (19%). The Fed's 2026 small business report names reaching customers as the most common operational challenge.
+- Finding: BrightLocal's October 2026 survey of about 1,000 US local business owners found the top barrier to more marketing was that it feels too technical (28%), ahead of time (23%) and budget (19%). The Fed's 2026 report names reaching customers as the top operational challenge.
 - Why it matters for JDX: Owners are held back by complexity more than price.
-- Try this: Make a plain statement post, "You run the shop. We handle the technical part.", and cut jargon from the Care plan page.
+- Try this: Make a plain statement post, "You run the shop. We handle the technical part." Cut jargon from the Care plan page.
 - Sources: Who Owns Marketing in a Small Business? (https://www.brightlocal.com/research/smb-report-who-owns-marketing/); 2026 Report on Employer Firms (https://www.fedsmallbusiness.org/2026-report-on-employer-firms)
