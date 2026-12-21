@@ -54,3 +54,9 @@
 - Why it matters for JDX: Loading the hero photo first is a checkable fix most sites skip.
 - Try this: On every build and Care check, load the hero image eagerly with fetchpriority="high" and record mobile LCP.
 - Sources: Web Almanac 2025: Performance (https://almanac.httparchive.org/en/2025/performance); How the Core Web Vitals metrics thresholds were defined (https://web.dev/articles/defining-core-web-vitals-thresholds)
+
+## 2026-12-21 16:07 ET · How other agencies position, package and price
+- Finding: Care plans are sold in two shapes. One small studio lists four tiers from $29 to $109 a month, each with a set number of edit hours (2 to 15) and a posted hourly rate after that. A large national agency charges $350 a month for updates, scans and backups, with other work billed at $150 an hour.
+- Why it matters for JDX: Owners cannot compare plans unless the edit allowance is stated.
+- Try this: On the Care $99 and Care + Growth $199 page, state in one line how many edits are covered and what extra work costs.
+- Sources: Website Care Plans (https://www.nayrudigital.com/website-care-plans); Website Maintenance Pricing (https://www.webfx.com/web-development/pricing/website-maintenance)
