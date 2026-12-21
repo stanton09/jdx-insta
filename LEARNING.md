@@ -35,3 +35,10 @@
 - Why it matters for JDX: New storefronts get press once; those without a linked site lose that reader.
 - Try this: Make a "Monmouth Street, Red Bank" Reel with a "Your Shop Here" sample design, hook: "The paper wrote about your opening. Where did the link go?"
 - Sources: Red Bank Coffee Shop Opens, Convenience Store Plans in Churn (https://www.redbankgreen.com/2026/10/red-bank-coffee-shop-opens-convenience-store-plans-in-churn10212026/); Red Bank Retail Churn: New Bar, Sushi, Smoothie and Jewelry Spots (https://www.redbankgreen.com/2026/09/red-bank-vape-shop-grocery-open-2-3-2/)
+
+
+## 2026-12-21 10:08 ET · What small local businesses struggle with online
+- Finding: BrightLocal's October 2026 survey of about 1,000 US local business owners found the top barrier to doing more marketing was that it feels too technical (28%), ahead of time (23%) and budget (19%). The Fed's 2026 small business report names reaching customers as the most common operational challenge.
+- Why it matters for JDX: Owners are held back by complexity more than price.
+- Try this: Make a plain statement post, "You run the shop. We handle the technical part.", and cut jargon from the Care plan page.
+- Sources: Who Owns Marketing in a Small Business? (https://www.brightlocal.com/research/smb-report-who-owns-marketing/); 2026 Report on Employer Firms (https://www.fedsmallbusiness.org/2026-report-on-employer-firms)
