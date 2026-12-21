@@ -29,3 +29,9 @@
 - Why it matters for JDX: Review count feeds prominence, one of Google's three local ranking factors.
 - Try this: Add a review-link button and printable QR sign to Care + Growth setup, with a reply checklist.
 - Sources: Tips to get more reviews (https://support.google.com/business/answer/3474122?hl=en); Create a Google link or QR code to request reviews (https://support.google.com/business/answer/16816815?hl=en); Tips to improve your local ranking on Google (https://support.google.com/business/answer/7091?hl=en)
+
+## 2026-12-21 08:18 ET · Local market
+- Finding: Red Bank's Monmouth Street gained several shops this fall: Julia's Coffee Co. at number 19 (October), an acai cafe at 42, a permanent-jewelry bar at 29 and a bar inside the Anderson Building at 200 (September). The local coverage linked a website for only some of them.
+- Why it matters for JDX: New storefronts get press once; those without a linked site lose that reader.
+- Try this: Make a "Monmouth Street, Red Bank" Reel with a "Your Shop Here" sample design, hook: "The paper wrote about your opening. Where did the link go?"
+- Sources: Red Bank Coffee Shop Opens, Convenience Store Plans in Churn (https://www.redbankgreen.com/2026/10/red-bank-coffee-shop-opens-convenience-store-plans-in-churn10212026/); Red Bank Retail Churn: New Bar, Sushi, Smoothie and Jewelry Spots (https://www.redbankgreen.com/2026/09/red-bank-vape-shop-grocery-open-2-3-2/)
