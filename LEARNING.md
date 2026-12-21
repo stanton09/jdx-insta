@@ -48,3 +48,9 @@
 - Why it matters for JDX: Hooks can be compared on strangers before one version reaches local followers.
 - Try this: With Jesse's yes, post two cuts of one Reel as trials with different first-second hook lines and keep the stronger one; check eligibility first.
 - Sources: Trial reels: Try content with non-followers first (https://creators.instagram.com/blog/instagram-trial-reels); Test Content With Non-Followers Using Trial Reels (https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first/)
+
+## 2026-12-21 14:08 ET · Web design and conversion craft
+- Finding: The 2025 Web Almanac found 48% of mobile sites pass Core Web Vitals. The main image is the largest element on 76% of mobile pages, yet about 16% lazy-load it and only 17% mark it high priority. Google's "good" load mark is 2.5 seconds for 75% of visits.
+- Why it matters for JDX: Loading the hero photo first is a small, checkable fix most sites skip.
+- Try this: On every build and Care check, load the hero image eagerly with fetchpriority="high" and record mobile LCP.
+- Sources: Web Almanac 2025: Performance (https://almanac.httparchive.org/en/2025/performance); How the Core Web Vitals metrics thresholds were defined (https://web.dev/articles/defining-core-web-vitals-thresholds)
