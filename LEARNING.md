@@ -25,7 +25,7 @@
 - Sources: Deconstructing the Power of Reels (https://business.meta.com/news/reels-creative-strategies/); Three tips for Reels ads creative optimization (https://business.meta.com/news/three-tips-for-reels-ads-creative-optimization/)
 
 ## 2026-12-20 20:07 ET · Google Business Profile, local search and reviews
-- Finding: Google lets a business create a review link or QR code from its profile (desktop only) for receipts, emails or a printed sign. Rewarding reviews with discounts or gifts is prohibited; replies should be specific, not promotional.
+- Finding: Google lets a business create a review link or QR code from its profile. Rewarding reviews with discounts or gifts is prohibited; replies should be specific, not promotional.
 - Why it matters for JDX: Review count feeds prominence, one of Google's three local ranking factors.
 - Try this: Add a review-link button and printable QR sign to Care + Growth setup, with a reply checklist.
 - Sources: Tips to get more reviews (https://support.google.com/business/answer/3474122?hl=en); Create a Google link or QR code to request reviews (https://support.google.com/business/answer/16816815?hl=en); Tips to improve your local ranking on Google (https://support.google.com/business/answer/7091?hl=en)
