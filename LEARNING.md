@@ -60,3 +60,9 @@
 - Why it matters for JDX: Owners cannot compare plans unless the edit allowance is stated.
 - Try this: On the Care $99 and Care + Growth $199 page, state in one line how many edits are covered and what extra work costs.
 - Sources: Website Care Plans (https://www.nayrudigital.com/website-care-plans); Website Maintenance Pricing (https://www.webfx.com/web-development/pricing/website-maintenance)
+
+## 2026-12-21 18:07 ET · Motion, sound and storytelling for 15-second videos
+- Finding: Atlassian's and Google's motion guides agree: things entering decelerate into place, things leaving accelerate away, and exits run shorter than entrances. Atlassian suggests changing only one or two properties per transition; Google's older guide calls anything over 400 ms slow.
+- Why it matters for JDX: Evenly paced, everything-moves-at-once animation is what makes a Reel look templated.
+- Try this: In the retention pass, check each text and screen move: ease-out in, ease-in out, exits quicker, at most two properties (possible BRAND.md craft rule).
+- Sources: Applying motion (https://atlassian.design/foundations/motion/applying-motion); Duration and easing (https://m1.material.io/motion/duration-easing.html)
