@@ -78,3 +78,9 @@
 - Why it matters for JDX: New Somerville shops get a ready audience, but only with a site and posts to share.
 - Try this: Add "submit the Alliance directory profile" to our launch checklist for Somerville sites.
 - Sources: Promote Your Business (https://downtownsomerville.org/promote-your-business/); May 13, 2026 Meeting Minutes (https://downtownsomerville.org/may-13-2026-meeting-minutes/); Candy shop signs five-year lease in Somerville (https://re-nj.com/candy-shop-signs-five-year-lease-in-somerville-deluccia-says/)
+
+## 2026-12-22 10:10 ET · What small local businesses struggle with online
+- Finding: LocaliQ and WordStream asked over 300 small businesses for their biggest website challenge: 35% named getting and converting traffic, 20% keeping content fresh. Constant Contact's August 2026 report says 47% of owners handle all their social media alone.
+- Why it matters for JDX: Owners' pain starts after launch, which is what Care and Social cover.
+- Try this: Make a Reel hooked "Your site launched. Then what?" showing a sample design getting a fresh update.
+- Sources: Small Business Website Trends Report 2026 (https://www.wordstream.com/blog/smb-website-trends-report-2026); Small Businesses Embrace the Role of 'Creator' to Get Seen in 2026 (https://www.constantcontact.com/blog/small-business-marketing-statistics/)
