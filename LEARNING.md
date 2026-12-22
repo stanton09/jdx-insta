@@ -92,7 +92,7 @@
 - Sources: Instagram Ranking Explained (https://about.instagram.com/blog/announcements/instagram-ranking-explained); Instagram Algorithm Shift: Why "Sends" Matter More Than Ever (https://www.searchenginejournal.com/instagram-algorithm-shift-why-sends-matter-more-than-ever/521389/)
 
 ## 2026-12-22 14:13 ET · Web design and conversion craft
-- Finding: Baymard's 2024 benchmark found the average checkout has 11.3 form fields when most sites need about 8; 89% still split first and last name. Google's form guidance (updated October 2026) says to use one name field, autocomplete values, numeric keyboards and guest checkout by default.
+- Finding: Baymard's 2024 benchmark found the average checkout has 11.3 form fields; most sites need about 8, and 89% split first and last name. Google's form guidance (updated October 2026) says to use one name field, autocomplete values, numeric keyboards and guest checkout.
 - Why it matters for JDX: Booking and ordering forms are where a local shop's site makes money.
-- Try this: Count fields on every JDX booking, order and contact form; cut optional ones, set autocomplete, and test autofill on a phone.
+- Try this: Count fields on every JDX booking, order and contact form; cut optional ones, set autocomplete, test phone autofill.
 - Sources: Checkout Optimization: Minimize Form Fields (https://baymard.com/research-articles/checkout-flow-average-form-fields); Payment and address form best practices (https://web.dev/articles/payment-and-address-form-best-practices)
