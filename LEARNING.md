@@ -104,7 +104,7 @@
 - Sources: Digital Marketing Pricing & Packages in New Jersey (https://truefuturemedia.com/pricing); LYFE Marketing on Clutch (https://clutch.co/profile/lyfe-marketing/smm-package)
 
 ## 2026-12-22 18:07 ET · Motion, sound and storytelling for 15-second videos
-- Finding: A 2024 PLOS ONE eye-tracking study (161 viewers) found muted subtitled clips cut comprehension only slightly (81% to 78%) but raised reported effort and lowered enjoyment sharply. Meta's Reels guidance, published by Adobe, says to design for sound on and keep key text inside the safe zone.
+- Finding: A 2024 PLOS ONE eye-tracking study (161 viewers) found muting subtitled clips cut comprehension slightly (81% to 78%) but raised effort and lowered enjoyment. Meta's Reels guidance says to design for sound on and keep text inside the safe zone.
 - Why it matters for JDX: A muted viewer works harder, so on-screen lines must be few and readable.
-- Try this: In the retention pass, watch each Reel muted once and with sound once; check no line sits under Instagram's buttons.
+- Try this: In the retention pass, watch each Reel once muted; check no line sits under Instagram's buttons.
 - Sources: Watching subtitled videos with the sound off (https://pmc.ncbi.nlm.nih.gov/articles/PMC11458047/); Unlock the potential of Reels (https://blog.adobe.com/en/publish/2024/11/04/unlock-potential-reels-best-practices-for-creative-success-using-adobe-creative-cloud)
