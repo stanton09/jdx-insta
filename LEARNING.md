@@ -84,3 +84,9 @@
 - Why it matters for JDX: Owners' pain starts after launch, which is what Care and Social cover.
 - Try this: Make a Reel hooked "Your site launched. Then what?" showing a sample design getting a fresh update.
 - Sources: Small Business Website Trends Report 2026 (https://www.wordstream.com/blog/smb-website-trends-report-2026); Small Businesses Embrace the Role of 'Creator' to Get Seen in 2026 (https://www.constantcontact.com/blog/small-business-marketing-statistics/)
+
+## 2026-12-22 12:08 ET · Instagram and short-video craft
+- Finding: Instagram's ranking explainer (2023) says Reels are ranked mainly on predicted reshares, watching to the end and likes. In a 2024 Reel, its head Adam Mosseri called sends per reach, meaning DMs to a friend, one of the most important signals, and said not to force it.
+- Why it matters for JDX: A like is weaker than one owner sending our Reel to another.
+- Try this: Add a question to the retention pass: "Who would a shop owner send this to?" Track sends per reach monthly (possible BRAND.md learning-loop addition).
+- Sources: Instagram Ranking Explained (https://about.instagram.com/blog/announcements/instagram-ranking-explained); Instagram Algorithm Shift: Why "Sends" Matter More Than Ever (https://www.searchenginejournal.com/instagram-algorithm-shift-why-sends-matter-more-than-ever/521389/)
