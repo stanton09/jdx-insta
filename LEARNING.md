@@ -68,7 +68,7 @@
 - Sources: Applying motion (https://atlassian.design/foundations/motion/applying-motion); Duration and easing (https://m1.material.io/motion/duration-easing.html)
 
 ## 2026-12-21 20:07 ET · Google Business Profile, local search and reviews
-- Finding: Google's special hours override regular hours for a holiday or event, for closures up to six days in a row; seven or more calls for "Temporarily closed". Google says to confirm holiday hours even when unchanged. Saving an hours change also creates an update post on the profile.
+- Finding: Google's special hours override regular hours for a holiday or event, for closures up to six days in a row; seven or more calls for "Temporarily closed". Google says to confirm holiday hours even when unchanged.
 - Why it matters for JDX: Holiday week is when a wrong "open" listing sends someone to a locked door.
-- Try this: Add a holiday-hours check to Care + Growth before each official holiday, and make a Reel: "Your listing says open on Christmas. Are you?"
+- Try this: Add a holiday-hours check to Care + Growth, and make a Reel: "Your listing says open on Christmas. Are you?"
 - Sources: How to set Special hours (https://support.google.com/business/answer/6303076?hl=en); Edit your business hours (https://support.google.com/business/answer/15300403?hl=en)
