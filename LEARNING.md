@@ -96,3 +96,9 @@
 - Why it matters for JDX: Booking and ordering forms are where a local shop's site makes money.
 - Try this: Count fields on every JDX booking, order and contact form; cut optional ones, set autocomplete, test phone autofill.
 - Sources: Checkout Optimization: Minimize Form Fields (https://baymard.com/research-articles/checkout-flow-average-form-fields); Payment and address form best practices (https://web.dev/articles/payment-and-address-form-best-practices)
+
+## 2026-12-22 16:08 ET · How other agencies position, package and price
+- Finding: One NJ agency's packages start at $1,000 a month for two platforms, bundling blog posts and follower engagement, yet the page gives no social post count or contract term. A Clutch reviewer of a national agency reports $1,900 a month in fees, with ad budget billed separately.
+- Why it matters for JDX: Owners cannot tell what a month of social actually delivers.
+- Try this: On the Social from $349 page, state posts and Reels per month, platforms covered, and that ad spend is separate.
+- Sources: Digital Marketing Pricing & Packages in New Jersey (https://truefuturemedia.com/pricing); LYFE Marketing on Clutch (https://clutch.co/profile/lyfe-marketing/smm-package)
