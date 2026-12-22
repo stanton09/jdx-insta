@@ -72,3 +72,9 @@
 - Why it matters for JDX: Holiday week is when a wrong "open" listing sends someone to a locked door.
 - Try this: Add a holiday-hours check to Care + Growth, and make a Reel: "Your listing says open on Christmas. Are you?"
 - Sources: How to set Special hours (https://support.google.com/business/answer/6303076?hl=en); Edit your business hours (https://support.google.com/business/answer/15300403?hl=en)
+
+## 2026-12-22 08:08 ET · Local market
+- Finding: The Downtown Somerville Alliance keeps a business directory whose sign-up form asks for website, hours, social links and opening date, and it reposts shops' original content. Its May minutes listed ribbon cuttings for Yoga Odyssey and Middlemist; a candy shop leased 28-32 West Main in June.
+- Why it matters for JDX: A new Somerville shop gets a ready local audience, but only with a site and posts to share.
+- Try this: Add "submit the Alliance directory profile" to our launch checklist for Somerville sites.
+- Sources: Promote Your Business (https://downtownsomerville.org/promote-your-business/); May 13, 2026 Meeting Minutes (https://downtownsomerville.org/may-13-2026-meeting-minutes/); Candy shop signs five-year lease in Somerville (https://re-nj.com/candy-shop-signs-five-year-lease-in-somerville-deluccia-says/)
