@@ -140,7 +140,7 @@
 - Sources: Understanding SC 2.5.8 Target Size (Minimum) (https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html); Accessible tap targets (https://web.dev/articles/accessible-tap-targets)
 
 ## 2026-12-23 16:07 ET · How other agencies position, package and price
-- Finding: One NJ studio sells sites at $149 to $299 a month with nothing upfront, on a 24-month term; the client owns the site once the term ends. Another shop charges $275 month to month, or $5,000 outright plus $50 hosting. Neither page says who holds the domain if a client leaves early.
+- Finding: One NJ studio sells sites at $149 to $299 a month, nothing upfront, on a 24-month term; the client owns the site afterward. Another shop charges $275 month to month, or $5,000 outright plus $50 hosting. Neither says who holds the domain if a client leaves early.
 - Why it matters for JDX: "No money down" hides the exit terms owners most need to know.
-- Try this: On the pricing page, state in one line who owns the domain, design and content, and what a client takes when they cancel.
+- Try this: State in one line on the pricing page who owns the domain, design and content when a client cancels.
 - Sources: The Perfect Website For Any Budget (https://designlabnj.com/pricing/); Pricing (https://wrightcustomwebsites.com/pricing/)
