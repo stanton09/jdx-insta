@@ -116,7 +116,7 @@
 - Sources: Manage your Business Profile photos & videos (https://support.google.com/business/answer/6103862?hl=en&co=GENIE.Platform%3DDesktop); Tips for business-specific photos on your Business Profile (https://support.google.com/business/answer/6123536?hl=en)
 
 ## 2026-12-23 08:08 ET · Local market
-- Finding: Asbury Park is turning over this month. A Dec. 22 roundup lists two shops there that shut their storefronts and now sell only online (a Cookman Avenue boutique and a flooded Fifth Avenue bookstore). An Italian bakery moves to the boardwalk in February.
+- Finding: Asbury Park is turning over this month. A Dec. 22 roundup lists two shops there, a boutique and a flooded bookstore, that shut their storefronts and now sell only online.
 - Why it matters for JDX: When a storefront closes or moves, the website is the one address that stays put.
 - Try this: Make an Asbury Park Reel with a "Your Shop Here" sample design, hook: "The lease ended. Did your customers follow you?"
 - Sources: Jersey Shore Businesses Closing Their Doors Heading Into 2027 (https://thelocalgirl.com/jerseyshore/jersey-shore-business-closures-winter-2026-2027/); 4 restaurants open, 2 close, 4 are coming to the Shore (https://www.yahoo.com/lifestyle/food-drink/articles/4-restaurants-open-2-close-100327817.html)
