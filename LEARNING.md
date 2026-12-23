@@ -122,7 +122,7 @@
 - Sources: Jersey Shore Businesses Closing Their Doors Heading Into 2027 (https://thelocalgirl.com/jerseyshore/jersey-shore-business-closures-winter-2026-2027/); 4 restaurants open, 2 close, 4 are coming to the Shore (https://www.yahoo.com/lifestyle/food-drink/articles/4-restaurants-open-2-close-100327817.html)
 
 ## 2026-12-23 10:08 ET · What small local businesses struggle with online
-- Finding: The U.S. Chamber's 2026 survey of 3,732 small businesses found 41% now run six or more tech platforms, up from 14% in 2022. ESET's 2026 survey of 4,400 small and midsize firms found 45% had a security incident in a year, with phishing the top cause.
+- Finding: The U.S. Chamber's 2026 survey of 3,732 small businesses found 41% now run six or more tech platforms, up from 14% in 2022. ESET's 2026 survey of 4,400 smaller firms found 45% had a security incident in a year, phishing the top cause.
 - Why it matters for JDX: Every added tool is another login for the owner to track and protect.
-- Try this: At Care onboarding, list every account tied to the site (domain, hosting, email, booking, social) and who holds each login.
+- Try this: At Care onboarding, list every account tied to the site (domain, hosting, email, booking, social) and who holds it.
 - Sources: 2026 Empowering Small Business Report (https://www.uschamber.com/technology/2026-empowering-small-business-report); ESET SMB Cyber Readiness Index 2026 (https://eset.com/blog/en/business-topics/prevention-and-awareness/eset-smb-cyber-readiness-index-2026/)
