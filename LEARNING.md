@@ -108,3 +108,9 @@
 - Why it matters for JDX: A muted viewer works harder, so on-screen lines must be few and readable.
 - Try this: In the retention pass, watch each Reel once muted; check no line sits under Instagram's buttons.
 - Sources: Watching subtitled videos with the sound off (https://pmc.ncbi.nlm.nih.gov/articles/PMC11458047/); Unlock the potential of Reels (https://blog.adobe.com/en/publish/2024/11/04/unlock-potential-reels-best-practices-for-creative-success-using-adobe-creative-cloud)
+
+## 2026-12-22 20:07 ET · Google Business Profile, local search and reviews
+- Finding: Google asks for at least three photos each of the exterior, interior, products, work in progress and team, in focus and without heavy filters. Videos can run up to 30 seconds at 720p or higher. The cover photo is not guaranteed to show first.
+- Why it matters for JDX: Most owners upload a logo and stop, so the listing shows whatever customers posted.
+- Try this: Add a photo shot list to Care + Growth setup: exterior from each approach, three inside, three of the work.
+- Sources: Manage your Business Profile photos & videos (https://support.google.com/business/answer/6103862?hl=en&co=GENIE.Platform%3DDesktop); Tips for business-specific photos on your Business Profile (https://support.google.com/business/answer/6123536?hl=en)
