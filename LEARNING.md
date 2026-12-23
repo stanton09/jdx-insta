@@ -126,3 +126,9 @@
 - Why it matters for JDX: Every added tool is another login for the owner to track and protect.
 - Try this: At Care onboarding, list every account tied to the site (domain, hosting, email, booking, social) and who holds it.
 - Sources: 2026 Empowering Small Business Report (https://www.uschamber.com/technology/2026-empowering-small-business-report); ESET SMB Cyber Readiness Index 2026 (https://eset.com/blog/en/business-topics/prevention-and-awareness/eset-smb-cyber-readiness-index-2026/)
+
+## 2026-12-23 12:07 ET · Instagram and short-video craft
+- Finding: On April 30, 2026 Instagram extended its originality rules from Reels to photos and carousels. Accounts that mostly re-upload others' work lose recommendations to non-followers until most posts in a rolling 30 days are original; borders, watermarks or caption credits do not count as edits.
+- Why it matters for JDX: Social clients often ask us to repost supplier, meme or customer content.
+- Try this: In Social plans, keep each client's feed mostly photos and video shot or designed for them; share others' posts through Stories, reposts or collabs.
+- Sources: Original Creators Get Priority (https://creators.instagram.com/blog/rewarding-original-creators-on-instagram); Original Content Guidelines (https://creators.instagram.com/original-content-guidelines)
