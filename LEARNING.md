@@ -144,3 +144,9 @@
 - Why it matters for JDX: "No money down" hides the exit terms owners most need to know.
 - Try this: State in one line on the pricing page who owns the domain, design and content when a client cancels.
 - Sources: The Perfect Website For Any Budget (https://designlabnj.com/pricing/); Pricing (https://wrightcustomwebsites.com/pricing/)
+
+## 2026-12-23 18:12 ET · Motion, sound and storytelling for 15-second videos
+- Finding: Prime Video's subtitle spec caps text at 17 characters per second, two lines of 42 characters, and keeps each on screen at least about 0.8 seconds. A 2018 PLOS ONE eye-tracking study (74 viewers) found comprehension held at 12, 16 and 20 characters per second.
+- Why it matters for JDX: It gives a number for how long each on-screen line must stay up.
+- Try this: In the retention pass, divide each line's character count by its seconds on screen; hold or trim anything above 17 (possible BRAND.md craft rule).
+- Sources: Prime Video Subtitling Guidelines (https://videocentral.amazon.com/support/delivery-specifications/prime-video-subtitling-guidelines); Viewers can keep up with fast subtitles (https://pmc.ncbi.nlm.nih.gov/articles/PMC6007935)
