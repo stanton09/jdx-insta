@@ -132,3 +132,9 @@
 - Why it matters for JDX: Social clients often ask us to repost supplier, meme or customer content.
 - Try this: In Social plans, keep each client's feed mostly work made for them; share others' posts through Stories, reposts or collabs.
 - Sources: Original Creators Get Priority (https://creators.instagram.com/blog/rewarding-original-creators-on-instagram); Original Content Guidelines (https://creators.instagram.com/original-content-guidelines)
+
+## 2026-12-23 14:08 ET · Web design and conversion craft
+- Finding: WCAG 2.2 (level AA) sets a floor for anything tappable: 24 by 24 CSS pixels, or enough clear space around it. Google's web.dev guidance aims higher, about 48 pixels (roughly a fingertip) with 8 pixels between targets, using padding to enlarge small icons.
+- Why it matters for JDX: Menu, call, booking and order buttons are mostly tapped by thumb on a phone.
+- Try this: Before launch, measure every button, nav link and social icon on a phone; pad anything under 48 pixels.
+- Sources: Understanding SC 2.5.8 Target Size (Minimum) (https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html); Accessible tap targets (https://web.dev/articles/accessible-tap-targets)
