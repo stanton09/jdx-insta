@@ -186,3 +186,9 @@
 - Why it matters for JDX: Owners judge a care plan by how fast a change goes live.
 - Try this: On the Care page, define an edit with three examples and state a turnaround in business days.
 - Sources: Update and Edit Limits (https://fourthcrownwebdesigns.freshdesk.com/support/solutions/articles/158000411641-update-and-edit-limits); WP Buffs Plans (https://wpbuffs.com/plans/)
+
+## 2026-12-24 18:12 ET · Motion, sound and storytelling for 15-second videos
+- Finding: WCAG's flash rule, which covers full-screen video, allows no more than three flashes in any second; saturated red flashes get a stricter test. Apple's reduced-motion criteria name parallax, animated blur, spinning and scaling as common triggers, and suggest dissolves or color fades for motion that carries meaning.
+- Why it matters for JDX: Our push-in is a scaling move, and fast cuts between dark and bright scenes can read as flashes.
+- Try this: In the retention pass, count light-dark swaps per second; keep push-ins slow, and use reduced-motion fallbacks on client sites.
+- Sources: Understanding SC 2.3.1: Three Flashes or Below Threshold (https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html); Reduced Motion evaluation criteria (https://developer.apple.com/help/app-store-connect/manage-app-accessibility/reduced-motion-evaluation-criteria)
