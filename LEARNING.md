@@ -180,3 +180,9 @@
 - Why it matters for JDX: Chat widgets, pixels and booking embeds can make a fast site feel stuck when tapped.
 - Try this: On each build and Care check, list outside scripts, remove unused ones, record mobile INP.
 - Sources: Interaction to Next Paint (INP) (https://web.dev/articles/inp); Web Almanac 2025: Third Parties (https://almanac.httparchive.org/en/2025/third-parties)
+
+## 2026-12-24 16:08 ET · How other agencies position, package and price
+- Finding: Two care sellers promise "unlimited" edits, then narrow it. One counts text, image and link changes, caps larger requests at one hour a month, and bills $100 an hour and $200 a new page beyond. Another, from $179 a month, excludes writing, design and custom code. Neither gives a turnaround time.
+- Why it matters for JDX: Owners judge a care plan by how fast a change goes live.
+- Try this: On the Care page, list what counts as an edit with three real examples and a stated turnaround in business days.
+- Sources: Update and Edit Limits (https://fourthcrownwebdesigns.freshdesk.com/support/solutions/articles/158000411641-update-and-edit-limits); WP Buffs Plans (https://wpbuffs.com/plans/)
