@@ -156,3 +156,9 @@
 - Why it matters for JDX: "Review funnel" tools that route unhappy customers away from Google break this policy.
 - Try this: In Care + Growth, send the review link to every customer after the visit, never a filtered list, and say so on the service page.
 - Sources: Prohibited & restricted content (https://support.google.com/contributionpolicy/answer/7400114?hl=en); Manage customer reviews (https://support.google.com/business/answer/3474050?hl=en-GB)
+
+## 2026-12-24 08:08 ET · Local market
+- Finding: Hillsborough Township holds ribbon cuttings for new businesses, ownership changes, expansions and permitted renovations, requested by form. Its 2026 calendar listing for a 32-year nail salon reopening on Route 206 after a fire gave a booking-app subdomain as the website.
+- Why it matters for JDX: Reopening shops get an official township listing, and the link in it is whatever address they have that day.
+- Try this: Make a Hillsborough Reel with a "Your Shop Here" sample design, hook: "The township cut your ribbon. Whose name is in your web address?"
+- Sources: What Constitutes a Ribbon Cutting? (https://hillsboroughnj.gov/news-announcements/2200-what-constitutes-a-ribbon-cutting); Ribbon Cutting: Topline Nails Hillsborough LLC (https://www.hillsboroughnj.gov/resident/calendar/ribbon-cutting-topline-nails-hillsborough-llc)
