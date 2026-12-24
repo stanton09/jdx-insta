@@ -150,3 +150,9 @@
 - Why it matters for JDX: It gives a number for how long each on-screen line must stay up.
 - Try this: In the retention pass, divide each line's character count by its seconds on screen; hold or trim anything above 17 (possible BRAND.md craft rule).
 - Sources: Prime Video Subtitling Guidelines (https://videocentral.amazon.com/support/delivery-specifications/prime-video-subtitling-guidelines); Viewers can keep up with fast subtitles (https://pmc.ncbi.nlm.nih.gov/articles/PMC6007935)
+
+## 2026-12-23 20:07 ET · Google Business Profile, local search and reviews
+- Finding: Google bars businesses from asking only happy customers for reviews, discouraging negative ones, or pressuring people to review while on the premises. Owner replies are screened too: usually live within 10 minutes, occasionally up to 30 days, and the reviewer is notified.
+- Why it matters for JDX: "Review funnel" tools that route unhappy customers away from Google break this policy.
+- Try this: In Care + Growth, send the review link to every customer after the visit, never a filtered list, and say so on the service page.
+- Sources: Prohibited & restricted content (https://support.google.com/contributionpolicy/answer/7400114?hl=en); Manage customer reviews (https://support.google.com/business/answer/3474050?hl=en-GB)
