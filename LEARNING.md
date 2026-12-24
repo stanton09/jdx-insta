@@ -174,3 +174,9 @@
 - Why it matters for JDX: Our 12 to 16 second Reels sit in the single-moment tier.
 - Try this: Keep demo Reels to one moment; test a 30 to 45 second how-to as a trial reel, and recheck old Reels for muted audio monthly.
 - Sources: Instagram Shares Ultimate Blueprint for Viral Reels in 2026 (https://www.iphoneincanada.ca/2026/09/28/instagram-shares-ultimate-blueprint-for-viral-reels-in-2026/); Instagram Reels (https://about.instagram.com/features/reels)
+
+## 2026-12-24 14:07 ET · Web design and conversion craft
+- Finding: Google rates a page responsive when taps, clicks and key presses get a visual reply within 200 milliseconds for 75% of visits; over 500 is poor, and script work is the usual cause. The 2025 Web Almanac found about nine in ten sites load outside services, with a median of 79 such requests per mobile page.
+- Why it matters for JDX: Chat widgets, pixels and booking embeds can make a fast-loading site feel stuck when tapped.
+- Try this: List every outside script on each build and Care check; remove unused ones and record mobile INP.
+- Sources: Interaction to Next Paint (INP) (https://web.dev/articles/inp); Web Almanac 2025: Third Parties (https://almanac.httparchive.org/en/2025/third-parties)
