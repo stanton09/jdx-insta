@@ -178,5 +178,5 @@
 ## 2026-12-24 14:07 ET · Web design and conversion craft
 - Finding: Google rates a page responsive when taps and key presses get a visual reply within 200 milliseconds for 75% of visits; over 500 is poor. The 2025 Web Almanac found nine in ten sites load outside services, a median of 79 requests per mobile page.
 - Why it matters for JDX: Chat widgets, pixels and booking embeds can make a fast site feel stuck when tapped.
-- Try this: List every outside script on each build and Care check; remove unused ones and record mobile INP.
+- Try this: On each build and Care check, list outside scripts, remove unused ones, record mobile INP.
 - Sources: Interaction to Next Paint (INP) (https://web.dev/articles/inp); Web Almanac 2025: Third Parties (https://almanac.httparchive.org/en/2025/third-parties)
