@@ -168,3 +168,9 @@
 - Why it matters for JDX: Owners lose repeat work in the inbox, after the site did its job.
 - Try this: On every client contact and booking form, add an instant confirmation and state the reply window beside the button.
 - Sources: Poor Communication Top Reason Customers Leave Small Businesses (https://news.honeybook.com/news/honeybook-research-poor-communication-top-reason-customers-leave-small-businesses); Don't ghost your leads (https://www.callrail.com/blog/dont-ghost-your-small-business-leads)
+
+## 2026-12-24 12:13 ET · Instagram and short-video craft
+- Finding: Instagram's 2026 Reels guide, as reported Sept. 28, sorts length by job: 3 to 15 seconds for one punchy moment, 15 to 60 for tutorials, up to 3 minutes for walkthroughs. Its Reels page adds that longer ones are not recommended to new audiences and licensed music can later be muted.
+- Why it matters for JDX: Our 12 to 16 second Reels sit in the single-moment tier.
+- Try this: Keep demo Reels to one moment; test a 30 to 45 second how-to as a trial reel, and recheck old Reels for muted audio monthly.
+- Sources: Instagram Shares Ultimate Blueprint for Viral Reels in 2026 (https://www.iphoneincanada.ca/2026/09/28/instagram-shares-ultimate-blueprint-for-viral-reels-in-2026/); Instagram Reels (https://about.instagram.com/features/reels)
