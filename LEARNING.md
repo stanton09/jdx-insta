@@ -164,7 +164,7 @@
 - Sources: What Constitutes a Ribbon Cutting? (https://hillsboroughnj.gov/news-announcements/2200-what-constitutes-a-ribbon-cutting); Ribbon Cutting: Topline Nails Hillsborough LLC (https://www.hillsboroughnj.gov/resident/calendar/ribbon-cutting-topline-nails-hillsborough-llc)
 
 ## 2026-12-24 10:08 ET · What small local businesses struggle with online
-- Finding: A Harris Poll for HoneyBook (503 service-business owners, 1,002 customers; released May 2026) found 36% of customers would not rehire a business that was hard to reach or slow to reply, ahead of professionalism (32%) and quality (30%). CallRail's February 2026 data says 38% of small businesses still check missed calls by hand.
+- Finding: A Harris Poll for HoneyBook (503 service-business owners, 1,002 customers; released May 2026) found 36% of customers would not rehire a business that was slow to reply or hard to reach, the top reason given. CallRail's February 2026 data says 38% of small businesses check missed calls by hand.
 - Why it matters for JDX: Owners lose repeat work in the inbox, after the site did its job.
 - Try this: On every client contact and booking form, add an instant confirmation and state the reply window beside the button.
-- Sources: Poor Communication Is the Top Reason Customers Leave Small Businesses (https://news.honeybook.com/news/honeybook-research-poor-communication-top-reason-customers-leave-small-businesses); Don't ghost your leads (https://www.callrail.com/blog/dont-ghost-your-small-business-leads)
+- Sources: Poor Communication Top Reason Customers Leave Small Businesses (https://news.honeybook.com/news/honeybook-research-poor-communication-top-reason-customers-leave-small-businesses); Don't ghost your leads (https://www.callrail.com/blog/dont-ghost-your-small-business-leads)
