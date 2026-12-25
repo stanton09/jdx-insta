@@ -211,3 +211,9 @@
 - Why it matters for JDX: Owners feel search traffic slipping and mostly face it alone.
 - Try this: In Care + Growth reports, show search visits and AI-referred visits month over month, in one plain line.
 - Sources: 2026 SEO Insights (https://localiq.com/blog/2026-seo-insights/); Small Business Marketing Trends Report 2026 (https://localiq.com/blog/small-business-marketing-trends-report-2026/)
+
+## 2026-12-25 12:08 ET · Instagram and short-video craft
+- Finding: Instagram gave each Reel a retention chart showing where viewers drop off; a flatter line means more held attention. Skip Rate, the share who leave within three seconds, replaced View Rate. Instagram publishes no "good" number for either.
+- Why it matters for JDX: Our first-second hook rule now has a direct measure.
+- Try this: In the monthly check, log each Reel's Skip Rate and steepest drop second beside its hook and scene; compare against our own past Reels only.
+- Sources: Instagram Adds Retention Insights for Reels (https://www.socialmediatoday.com/news/instagram-adds-retention-insights-reels/758464/); Instagram Reel Analytics: Retention & Skip Rate Explained (https://metricool.com/instagram-reel-analytics/)
