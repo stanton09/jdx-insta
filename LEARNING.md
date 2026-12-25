@@ -231,7 +231,7 @@
 - Sources: Facebook Social Media Management Packages & Pricing (https://biziq.com/social-media-advertising-pricing/); What it costs & how billing works (https://www.99dollarsocial.com/knowledge-base/pricing-and-plans)
 
 ## 2026-12-25 18:07 ET · Motion, sound and storytelling for 15-second videos
-- Finding: Google's ABCD video guidance and TikTok's ad guidance describe the same three beats: get to the story fast, keep the product on screen through the middle, and end on one stated action. Google adds that sound and text should carry the same message, with nothing competing.
+- Finding: Google's ABCD video guidance and TikTok's ad guidance share three beats: reach the story fast, keep the product on screen, end on one stated action. Google adds that sound and text should carry the same message.
 - Why it matters for JDX: Our end card shows the tile and web address but asks for nothing.
 - Try this: Add one plain action line to the end card, such as "Type your shop's name at jdxstudio.com" (possible BRAND.md end-card addition).
 - Sources: About the ABCDs of effective video ads (https://support.google.com/google-ads/answer/14783551); Creative best practices for top-performing ads (https://ads.tiktok.com/business/en-US/blog/creative-best-practices-top-performing-ads)
