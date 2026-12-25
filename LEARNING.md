@@ -192,3 +192,9 @@
 - Why it matters for JDX: Our push-in is a scaling move, and fast dark-to-bright cuts can read as flashes.
 - Try this: In the retention pass, count light-dark swaps per second; keep push-ins slow; add reduced-motion fallbacks on client sites.
 - Sources: Understanding SC 2.3.1: Three Flashes or Below Threshold (https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html); Reduced Motion evaluation criteria (https://developer.apple.com/help/app-store-connect/manage-app-accessibility/reduced-motion-evaluation-criteria)
+
+## 2026-12-24 20:07 ET · Google Business Profile, local search and reviews
+- Finding: Google wants the profile name to match the sign exactly: no taglines, towns, services, hours or all caps, or the profile can be suspended. Keywords belong in categories: one specific primary ("Nail salon", not "Salon") plus a few extras. Categories unlock features like booking buttons, and changing one can trigger re-verification.
+- Why it matters for JDX: Owners often pad the name with a town or service to rank.
+- Try this: In Care + Growth setup, compare the profile name to the storefront sign and site header, then set the most specific primary category.
+- Sources: Guidelines for representing your business on Google (https://support.google.com/business/answer/3038177?hl=en); Manage your business category (https://support.google.com/business/answer/7249669?hl=en)
