@@ -205,3 +205,9 @@
 - Why it matters for JDX: The opening or moving announcement is when people first look a place up.
 - Try this: Make a pre-opening page stage one of a site build: name, address, opening season, map, email signup.
 - Sources: Downtown Standard Sets 2027 Open In Red Bank (https://patch.com/new-jersey/redbank/downtown-standard-sets-2027-open-red-bank); Rallo Unveils Plans for Gas Station in Churn (https://www.redbankgreen.com/?p=210452)
+
+## 2026-12-25 10:09 ET · What small local businesses struggle with online
+- Finding: LocaliQ's read of a 300-plus small business survey (updated August 2026) says 40% saw traffic disrupted by Google changes and AI answers in search, and 57% of solo owners handle SEO themselves. Its trends report has 59% expecting new customers to be hard to find.
+- Why it matters for JDX: Owners feel search traffic slipping and mostly face it alone.
+- Try this: In Care + Growth reports, show search visits and AI-referred visits month over month, in one plain line.
+- Sources: 2026 SEO Insights (https://localiq.com/blog/2026-seo-insights/); Small Business Marketing Trends Report 2026 (https://localiq.com/blog/small-business-marketing-trends-report-2026/)
