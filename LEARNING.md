@@ -217,3 +217,9 @@
 - Why it matters for JDX: Our first-second hook rule now has a direct measure.
 - Try this: In the monthly check, log each Reel's Skip Rate and steepest drop second beside its hook and scene; compare against our own past Reels only.
 - Sources: Instagram Adds Retention Insights for Reels (https://www.socialmediatoday.com/news/instagram-adds-retention-insights-reels/758464/); Instagram Reel Analytics: Retention & Skip Rate Explained (https://metricool.com/instagram-reel-analytics/)
+
+## 2026-12-25 14:07 ET · Web design and conversion craft
+- Finding: Google's font guidance says use fewer web fonts, serve WOFF2, pick a font-display setting on purpose, and match the fallback font's size with size-adjust so text does not jump. The 2025 Web Almanac found about 88% of sites load web fonts, half use swap, and about 12% preload one.
+- Why it matters for JDX: Our look uses three families, so late fonts can shift headlines on phones.
+- Try this: On each build, load only the weights used, preload the headline font, and size-match fallbacks.
+- Sources: Best practices for fonts (https://web.dev/articles/font-best-practices); Web Almanac 2025: Fonts (https://almanac.httparchive.org/en/2025/fonts)
