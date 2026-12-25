@@ -225,7 +225,7 @@
 - Sources: Best practices for fonts (https://web.dev/articles/font-best-practices); Web Almanac 2025: Fonts (https://almanac.httparchive.org/en/2025/fonts)
 
 ## 2026-12-25 16:07 ET · How other agencies position, package and price
-- Finding: "No contract" social plans still carry terms in the small print. One national seller adds a one-time setup charge of $658 to $1,398 on plans from $399 a month. A $99 plan wants cancel requests seven days before renewal, and its refund depends on taking the published posts down.
+- Finding: "No contract" social plans still carry terms. One national seller adds a setup charge of $658 to $1,398 on plans from $399 a month. A $99 plan wants cancel requests seven days before renewal; refunds require removing the published posts.
 - Why it matters for JDX: Month to month only reassures if the start and exit costs are stated too.
-- Try this: On the Social page, state any setup charge, the cancellation notice in days, and that published posts stay on the client's account.
+- Try this: On the Social page, state any setup charge, the cancellation notice in days, and that published posts stay up.
 - Sources: Facebook Social Media Management Packages & Pricing (https://biziq.com/social-media-advertising-pricing/); What it costs & how billing works (https://www.99dollarsocial.com/knowledge-base/pricing-and-plans)
