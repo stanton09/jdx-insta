@@ -201,7 +201,7 @@
 
 
 ## 2026-12-25 08:20 ET · Local market
-- Finding: Red Bank's next openings are announced well ahead. A Dec. 23 notice for Downtown Standard, a bar and kitchen due early 2027 at 10 West Front Street, already linked the venue's own domain with no date set. In August a barber was reported moving from West Front to 75 Monmouth Street.
+- Finding: Red Bank's next openings are announced well ahead. A Dec. 23 notice for Downtown Standard, a bar due early 2027 at 10 West Front Street, already linked its own domain with no date set. In August a barber was reported moving to 75 Monmouth Street.
 - Why it matters for JDX: The opening or moving announcement is when people first look a place up.
-- Try this: Offer a pre-opening page as the first stage of a site build: name, address, opening season, map, email signup.
+- Try this: Make a pre-opening page stage one of a site build: name, address, opening season, map, email signup.
 - Sources: Downtown Standard Sets 2027 Open In Red Bank (https://patch.com/new-jersey/redbank/downtown-standard-sets-2027-open-red-bank); Rallo Unveils Plans for Gas Station in Churn (https://www.redbankgreen.com/?p=210452)
