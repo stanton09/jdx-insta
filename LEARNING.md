@@ -247,3 +247,9 @@
 - Why it matters for JDX: A second location needs its own page with address and hours, not a new site.
 - Try this: Offer growing shops a location page per storefront, each matching its own Google Business Profile.
 - Sources: LeGrand Coffee House opens second NJ location in Middletown (https://njbiz.com/legrand-coffee-house-middletown-second-nj-location/); MilkShake Factory to open fifth NJ location in Middletown (https://njbiz.com/milkshake-factory-middletown-nj-opening/); New Tenant Revealed For Former Big Lots Store In Middletown (https://patch.com/new-jersey/middletown-nj/gym-will-open-former-middletown-big-lots-store)
+
+## 2026-12-26 10:08 ET · What small local businesses struggle with online
+- Finding: DreamHost surveyed 1,000 US owners and managers of firms with 50 or fewer staff (October 2025): 38% said their website had been hacked or infected, and 24% had never tested restoring a backup. Proton's February 2026 survey of 3,000 smaller firms says logins still get passed around by email and chat.
+- Why it matters for JDX: Owners assume a backup works until the day they need it.
+- Try this: In Care, run a test restore on a schedule and report the date; collect client logins through a password manager, never email.
+- Sources: 12% of Small Businesses Say They've Paid a Ransom Demand (https://www.dreamhost.com/blog/?p=77808); SMB cybersecurity report (https://proton.me/business/blog/smb-cybersecurity-report)
