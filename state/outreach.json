@@ -2,12 +2,19 @@
  "downtownsomerville": {
   "id": "17841401462197391",
   "biography": "Official account of the Downtown Somerville Alliance. Downtown Somerville NJ is known for its events, arts & culture, retail, and dining experiences 💙",
-  "followers_count": 23995,
-  "media_count": 3014,
+  "followers_count": 23998,
+  "media_count": 3015,
   "name": "Downtown Somerville Alliance",
   "username": "downtownsomerville",
   "website": "https://linktr.ee/somervillenj",
   "media": [
+   {
+    "id": "18037863794913221",
+    "caption": "Merry Christmas from the Downtown Somerville Alliance! We are wishing you all a very happy holiday ❤️",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhYDNYGi6bO/",
+    "timestamp": "2026-12-25T15:00:59+0000"
+   },
    {
     "id": "18108753044546574",
     "caption": "🎄 Your Holiday Weekend in Downtown Somerville | December 25–27\n\nKeep the holiday spirit going! From seasonal sales and creative workshops to delicious bites and specialty drinks, there’s plenty to discover in Downtown Somerville this weekend.\n\n✨ Shop post-holiday deals and unique gifts\n🎨 Get creative with a winter DIY project\n☕ Treat yourself to a cracked latte or bubble tea\n🥪 Grab a delicious bit",
@@ -21,13 +28,6 @@
     "media_type": "IMAGE",
     "permalink": "https://www.instagram.com/p/DhVXhHgDTyf/",
     "timestamp": "2026-12-24T14:00:49+0000"
-   },
-   {
-    "id": "18119938226332128",
-    "caption": "The 12 Days of Giveaways are drawing to an end, but it's not over just yet! Here is Day 11!\n\nWe’re giving you another chance to WIN a $25 Downtown Somerville Gift Card! 🎁\n\nHere’s today’s question:\n\nLet’s spread a little extra holiday cheer to the people who make our downtown special! Has a local business made your day brighter with a warm welcome, thoughtful service, or a memorable experience? ❤️ ",
-    "media_type": "IMAGE",
-    "permalink": "https://www.instagram.com/p/DhSyuEsjT6y/",
-    "timestamp": "2026-12-23T14:00:48+0000"
    }
   ]
  },
@@ -66,12 +66,19 @@
  "redbank_nj": {
   "id": "17841400002854805",
   "biography": "Free Parking Downtown Every Sunday!",
-  "followers_count": 24166,
-  "media_count": 2826,
+  "followers_count": 24161,
+  "media_count": 2827,
   "name": "Red Bank RiverCenter",
   "username": "redbank_nj",
   "website": "http://redbank.org",
   "media": [
+   {
+    "id": "18086925413348276",
+    "caption": "The lights are still shining in Your Downtown for the Holidays! We put together a guide featuring Year-End happenings at a number of downtown locations including 26westonthenavesink atimetokiln anderson.market backtonaturenj bombayriver bougiefire cabana19 cameraculturenj cupcake_magician dorldorredbank flxflopilates shopatforge giselleboutique_redbank jayandsilentbobstash karenjosephsalon mckayim",
+    "media_type": "CAROUSEL_ALBUM",
+    "permalink": "https://www.instagram.com/p/DhY14AHERBR/",
+    "timestamp": "2026-12-25T22:23:14+0000"
+   },
    {
     "id": "17962368753274269",
     "caption": "Wishing you a Merry Christmas and a Happy New Year! Now bring us some figgy pudding!  #redbanknj #monmouthcountynj #holidays #christmas #santaclaus",
@@ -85,31 +92,24 @@
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhQ7qSBggcv/",
     "timestamp": "2026-12-22T20:40:56+0000"
-   },
-   {
-    "id": "18201981166400891",
-    "caption": "One week away!!! #redbanknj #christmas #holidays #familyfun #holidaylights",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhGmXcFAw7o/",
-    "timestamp": "2026-12-18T20:22:27+0000"
    }
   ]
  },
  "esposraritannj": {
   "id": "17841411581850289",
   "biography": "🍷🍸🍝🥩🧀🥖\nSince 1974\nOld School NJ Italian-American 🇮🇹🇺🇸",
-  "followers_count": 9496,
+  "followers_count": 9506,
   "media_count": 1807,
   "name": "Espo’s Restaurant & Bar",
   "username": "esposraritannj",
   "website": "https://www.esposrestaurantandbar.com/",
   "media": [
    {
-    "id": "17998292535096624",
-    "caption": "Merry Christmas from our Espo’s family to yours! 🎄❤️\n\nWe will be closed today, Christmas Eve, and tomorrow, Christmas Day, to allow our incredible staff to spend the holidays with their loved ones.\n\nChristmas Eve catering pickups will still take place today as scheduled.\n\nWe are so grateful for another holiday season filled with familiar faces, good food, and unforgettable memories.\n\nWishing you a",
+    "id": "18084958679393424",
+    "caption": "Merry Christmas from our Espo’s family to yours! 🎄❤️\n\nWe will be closed today, Christmas Day, to allow our incredible staff to spend the holidays with their loved ones.\n\nWe are so grateful for another holiday season filled with familiar faces, good food, and unforgettable memories.\n\nWishing you and your families a very Merry Christmas filled with love, laughter, and full tables!\n\nWe’ll see you Sat",
     "media_type": "IMAGE",
-    "permalink": "https://www.instagram.com/p/DhVaMZPzy1O/",
-    "timestamp": "2026-12-24T14:23:55+0000"
+    "permalink": "https://www.instagram.com/p/DhYDMHVztSZ/",
+    "timestamp": "2026-12-25T15:00:55+0000"
    },
    {
     "id": "18144624997779134",
@@ -193,8 +193,8 @@
  "ospreylaneboutique": {
   "id": "17841452286899477",
   "biography": "🤍 Here to find the Osprey in you 🤍\n*Located in Downtown Somerville, NJ💕\n*Mobile Boutique\n*Women’s clothing and accessories\n*We carry sizes XS-3X",
-  "followers_count": 3202,
-  "media_count": 973,
+  "followers_count": 3203,
+  "media_count": 974,
   "name": "Osprey Lane Boutique",
   "username": "ospreylaneboutique",
   "website": "https://osprey-lane.com/shop/",
@@ -225,7 +225,7 @@
  "opalescencesalon": {
   "id": "17841451125353377",
   "biography": "🏆Central NJ Best Hair Salon 2023 + 2025\n📍 Somerville, NJ\n♻️ eco conscious sustainable salon\n⚡️ gender free | gratuity free | hourly pricing",
-  "followers_count": 3518,
+  "followers_count": 3516,
   "media_count": 1175,
   "name": "NJ Sustainable Hair Salon",
   "username": "opalescencesalon",
@@ -288,7 +288,7 @@
  "catcetera_nj": {
   "id": "17841457270343654",
   "biography": "Somerset county’s first cat lounge! \nBookings available on our website. \nWe are located at:\n44 W Somerset St.\nSuite B\nRaritan NJ, 08869",
-  "followers_count": 4237,
+  "followers_count": 4238,
   "media_count": 164,
   "name": "catcetera cat lounge",
   "username": "catcetera_nj",
@@ -320,7 +320,7 @@
  "theatlantichousenj": {
   "id": "17841405739591498",
   "biography": "Rooftop Restaurant and Bar. Fresh local fare. Amazing cocktails. \n67 First Avenue Atlantic Highlands NJ 07716\n848-300-2408",
-  "followers_count": 7861,
+  "followers_count": 7860,
   "media_count": 933,
   "name": "The Atlantic House",
   "username": "theatlantichousenj",
@@ -352,7 +352,7 @@
  "stradapizzabar": {
   "id": "17841448921813134",
   "biography": "woodfired italian dishes by @chefkenmansfield",
-  "followers_count": 9567,
+  "followers_count": 9572,
   "media_count": 214,
   "name": "| strada |",
   "username": "stradapizzabar",
@@ -385,11 +385,18 @@
   "id": "17841461723939844",
   "biography": "Your new favorite Diner! 🍽️\nOpen Mon-sun from 7 am to to 8 pm❗️\nCome in ☺️ everyone is welcome to enjoy a meal",
   "followers_count": 552,
-  "media_count": 175,
+  "media_count": 176,
   "name": "The Atlantic Diner",
   "username": "theatlanticdiner",
   "website": "https://theatlanticdiner.square.site",
   "media": [
+   {
+    "id": "18125000659765622",
+    "caption": "From our family to yours, Merry Christmas! ❤️\nWe are so grateful for every customer, every visit, and every memory shared around our tables.\nWishing you and your loved ones a beautiful holiday filled with love, laughter, good food, and blessings.\nThank you for being part of our Atlantic Diner family!\nWith love,\nThe Atlantic Diner Family ❤",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DhYAo66iQgF/",
+    "timestamp": "2026-12-25T14:38:39+0000"
+   },
    {
     "id": "18116815772364695",
     "caption": "🎄❤️ Still have a million things to do before Christmas?\n\nShopping, wrapping, cooking, cleaning… let us take care of breakfast! 😂🍳\n\nSkip the cooking and enjoy a delicious breakfast with us. Rather stay cozy at home? We DELIVER! 🛵\n\n📍 Dine in, take out or get it delivered!\n\n⏰ OPEN TODAY UNTIL 1 PM!\n\nMerry Christmas Eve from all of us at Atlantic Diner! ❤️🎅",
@@ -403,13 +410,6 @@
     "media_type": "IMAGE",
     "permalink": "https://www.instagram.com/p/Dg-y3ngCsAu/",
     "timestamp": "2026-12-15T19:37:18+0000"
-   },
-   {
-    "id": "18122853824518701",
-    "caption": "🎄❤️ Let us take care of the cooking this holiday season!\n\nThe Atlantic Diner will be offering holiday catering for Christmas Eve & Christmas Day! ✨\n\nWhether you’re hosting a family gathering, celebrating with friends, or planning a holiday dinner, let us help make your celebrations a little more delicious.\n\nEnjoy the holidays, leave the cooking to us! ❤️\n\n📞 Contact us for catering inquiries and or",
-    "media_type": "CAROUSEL_ALBUM",
-    "permalink": "https://www.instagram.com/p/Dg0oVhPGPxI/",
-    "timestamp": "2026-12-11T20:52:17+0000"
    }
   ]
  }
