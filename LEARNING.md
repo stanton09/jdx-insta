@@ -253,3 +253,9 @@
 - Why it matters for JDX: Owners assume a backup works until the day they need it.
 - Try this: In Care, run a test restore on a schedule and report the date; collect client logins through a password manager, never email.
 - Sources: 12% of Small Businesses Say They've Paid a Ransom Demand (https://www.dreamhost.com/blog/?p=77808); SMB cybersecurity report (https://proton.me/business/blog/smb-cybersecurity-report)
+
+## 2026-12-26 12:10 ET · Instagram and short-video craft
+- Finding: Instagram head Adam Mosseri, as reported Nov. 3, said a carousel someone scrolls past can return later opening on its second slide, and one with music can show in the Reels viewer. Metricool's Dec. 18 roundup adds that published carousels can be reordered and each slide can carry its own caption.
+- Why it matters for JDX: Our weekly swipe carousel gets two first impressions, so slide two is a second hook.
+- Try this: Write slide two as a standalone hook with a real sample design, and add library music Jesse picks.
+- Sources: What's working on Instagram right now? Carousels and sends, says Adam Mosseri (https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri); Instagram Updates and News 2026 (https://metricool.com/instagram-news/)
