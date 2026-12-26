@@ -265,3 +265,9 @@
 - Why it matters for JDX: Motion is our signature, so a looping hero or demo on a client site can fail the lowest accessibility level.
 - Try this: On every build, switch non-essential animation off under prefers-reduced-motion and give any loop over five seconds a visible pause button.
 - Sources: Understanding SC 2.2.2: Pause, Stop, Hide (https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide); Animation and motion (https://web.dev/learn/accessibility/motion)
+
+## 2026-12-26 16:08 ET · How other agencies position, package and price
+- Finding: Two national hosts' design-service terms give owners two to three business days after the kickoff call to hand over all page content; otherwise the build uses licensed stock material. Neither promises a launch date, and two months of silence can end the project with no refund.
+- Why it matters for JDX: Owners rarely have copy and photos ready, so that clock produces generic sites.
+- Try this: On the Websites page, list what we need from the owner, by when, and a launch window in business days.
+- Sources: Bluehost Professional Services Agreement (https://www.bluehost.com/en-ca/terms/professionalservices); Network Solutions Professional Services Agreement (https://legal.newfold.com/NetSolProfessionalServicesAgreement.pdf)
