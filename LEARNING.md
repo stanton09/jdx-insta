@@ -241,3 +241,9 @@
 - Why it matters for JDX: Plumbers, cleaners and landscapers often show a home address or list every county.
 - Try this: In Care + Growth setup for trades, hide a home address and enter real towns served, matching the site's service-area page.
 - Sources: Manage your service areas for service-area & hybrid businesses (https://support.google.com/business/answer/9157481?hl=en); Manage your business address (https://support.google.com/business/answer/2853879?hl=en)
+
+## 2026-12-26 08:10 ET · Local market
+- Finding: Middletown's 2026 openings sit in Route 35 strip centers and are mostly second locations: a Woodbridge coffee house in Kings Commons (July), a Howell gym taking the old Big Lots, and an owner-run milkshake franchise at Middletown Plaza (November). Coverage linked each brand's main site or location page.
+- Why it matters for JDX: A second location needs its own page with address and hours, not a new site.
+- Try this: Offer growing shops a location page per storefront, each matching its own Google Business Profile.
+- Sources: LeGrand Coffee House opens second NJ location in Middletown (https://njbiz.com/legrand-coffee-house-middletown-second-nj-location/); MilkShake Factory to open fifth NJ location in Middletown (https://njbiz.com/milkshake-factory-middletown-nj-opening/); New Tenant Revealed For Former Big Lots Store In Middletown (https://patch.com/new-jersey/middletown-nj/gym-will-open-former-middletown-big-lots-store)
