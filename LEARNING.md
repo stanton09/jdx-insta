@@ -235,3 +235,9 @@
 - Why it matters for JDX: Our end card shows the tile and web address but asks for nothing.
 - Try this: Add one plain action line to the end card, such as "Type your shop's name at jdxstudio.com" (possible BRAND.md end-card addition).
 - Sources: About the ABCDs of effective video ads (https://support.google.com/google-ads/answer/14783551); Creative best practices for top-performing ads (https://ads.tiktok.com/business/en-US/blog/creative-best-practices-top-performing-ads)
+
+## 2026-12-25 20:12 ET · Google Business Profile, local search and reviews
+- Finding: Google lets businesses that travel to customers list up to 20 service areas by town or ZIP code, not radius, within roughly two hours' drive. If nobody is served at the address, it should be hidden; a storefront address needs permanent signage and staffed hours.
+- Why it matters for JDX: Plumbers, cleaners and landscapers often show a home address or list every county.
+- Try this: In Care + Growth setup for trades, hide a home address and enter real towns served, matching the site's service-area page.
+- Sources: Manage your service areas for service-area & hybrid businesses (https://support.google.com/business/answer/9157481?hl=en); Manage your business address (https://support.google.com/business/answer/2853879?hl=en)
