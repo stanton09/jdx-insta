@@ -259,3 +259,9 @@
 - Why it matters for JDX: Our weekly swipe carousel gets two first impressions, so slide two is a second hook.
 - Try this: Write slide two as a standalone hook with a real sample design, and add library music Jesse picks.
 - Sources: What's working on Instagram right now? Carousels and sends, says Adam Mosseri (https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri); Instagram Updates and News 2026 (https://metricool.com/instagram-news/)
+
+## 2026-12-26 14:12 ET · Web design and conversion craft
+- Finding: WCAG 2.2 (level A) says movement that starts on its own, runs past five seconds and sits beside other content needs a way to pause, stop or hide it. Google's accessibility course says to honor the visitor's reduce-motion setting and drop motion that carries no meaning.
+- Why it matters for JDX: Motion is our signature, so a looping hero or demo on a client site can fail the lowest accessibility level.
+- Try this: On every build, switch non-essential animation off under prefers-reduced-motion and give any loop over five seconds a visible pause button.
+- Sources: Understanding SC 2.2.2: Pause, Stop, Hide (https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide); Animation and motion (https://web.dev/learn/accessibility/motion)
