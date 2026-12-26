@@ -271,3 +271,9 @@
 - Why it matters for JDX: Owners rarely have copy and photos ready, so that clock yields generic sites.
 - Try this: On the Websites page, list what we need from the owner, by when, and a launch window in business days.
 - Sources: Bluehost Professional Services Agreement (https://www.bluehost.com/en-ca/terms/professionalservices); Network Solutions Professional Services Agreement (https://legal.newfold.com/NetSolProfessionalServicesAgreement.pdf)
+
+## 2026-12-26 18:07 ET · Motion, sound and storytelling for 15-second videos
+- Finding: IBM's Carbon and Google's Material motion guides both say a group of items should enter staggered about 20 ms apart, in one direction, never all at once, so the eye has one focal point. Carbon keeps the whole stagger under 500 ms and sends the main action in near the end.
+- Why it matters for JDX: Sample-design reveals with every element landing together read as a template.
+- Try this: In Reels, cascade headline, design and label one frame apart, top to bottom, under half a second, end-card tile last.
+- Sources: Choreography (https://carbondesignsystem.com/elements/motion/choreography/); Motion: Choreography (https://m1.material.io/motion/choreography.html)
