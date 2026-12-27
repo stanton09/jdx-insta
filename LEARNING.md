@@ -313,3 +313,9 @@
 - Why it matters for JDX: At $99, owners cannot tell how fast anyone answers when the site breaks.
 - Try this: On the Care page, state our reply window in business hours and what counts as urgent, in one line.
 - Sources: WordPress support plans (https://sitecare.com/pricing); Care Plans (https://www.cre8d-design.com/services/care-plans/)
+
+## 2026-12-27 18:08 ET · Motion, sound and storytelling for 15-second videos
+- Finding: Ipsos reviewed over 2,000 video ads (February 2020): brand-owned cues such as a signature sound beat borrowed music, and audio cues are used less often yet tend to work harder than some visual ones. A 2022 journal study found an upbeat sound logo landed better at an ad's end.
+- Why it matters for JDX: Our signature assets are all visual; the music changes every post.
+- Try this: Make one short upbeat sound for the end-card tile and reuse it on every Reel (possible BRAND.md signature-asset addition, Jesse's pick).
+- Sources: The Power of You (https://www.ipsos.com/en-uk/power-you-why-distinctive-brand-assets-are-driving-force-creative-effectiveness); Small sounds, big impact (https://digitalcommons.uri.edu/cba_facpubs/491)
