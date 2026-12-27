@@ -301,3 +301,9 @@
 - Why it matters for JDX: Our fixed-day series cannot lean on a "next part" button.
 - Try this: Open each series Reel with the same mono label naming the series and day, and pin one Reel per series.
 - Sources: Meta Adds Audio Links, Trending Insights and Reference Reels to Edits, Drops Series Linking (https://www.netinfluencer.com/meta-adds-audio-links-trending-insights-and-reference-reels-to-edits-drops-series-linking/); Instagram Is Removing Reels Series Linking Starting October 28 (https://www.selfemployed.com/news/instagram-removes-reels-series-linking-october-28-2026/)
+
+## 2026-12-27 14:13 ET · Web design and conversion craft
+- Finding: WCAG 2.2 (level AA) says login cannot depend on memory or retyping: password managers must fill the fields, and passwords and one-time codes must be pasteable. Google's sign-in guide, updated Nov. 10, adds autocomplete values and a show-password toggle.
+- Why it matters for JDX: Ordering, booking and app accounts all start at a login screen.
+- Try this: On every build with accounts, test login with a password manager and a pasted code before launch.
+- Sources: Understanding SC 3.3.8: Accessible Authentication (Minimum) (https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication); Build a sign-in form that follows best practice (https://developer.chrome.com/docs/modern-web-guidance/guides/forms/autofill-sign-in-form)
