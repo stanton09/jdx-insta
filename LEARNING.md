@@ -307,3 +307,9 @@
 - Why it matters for JDX: Ordering, booking and app accounts all start at a login screen.
 - Try this: On every build with accounts, test login with a password manager and a pasted code before launch.
 - Sources: Understanding SC 3.3.8: Accessible Authentication (Minimum) (https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication); Build a sign-in form that follows best practice (https://developer.chrome.com/docs/modern-web-guidance/guides/forms/autofill-sign-in-form)
+
+## 2026-12-27 16:07 ET · How other agencies position, package and price
+- Finding: Response time is sold as a price tier. One national care seller's page (modified Nov. 18) promises same-day replies at $435 a month and a one-hour reply at $2,190. A design studio's care page lists hours and rates across four plans, yet states no reply time.
+- Why it matters for JDX: At $99, owners cannot tell how fast anyone answers when the site breaks.
+- Try this: On the Care page, state our reply window in business hours and what counts as urgent, in one line.
+- Sources: WordPress support plans (https://sitecare.com/pricing); Care Plans (https://www.cre8d-design.com/services/care-plans/)
