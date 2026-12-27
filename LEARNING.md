@@ -279,7 +279,7 @@
 - Sources: Choreography (https://carbondesignsystem.com/elements/motion/choreography/); Motion: Choreography (https://m1.material.io/motion/choreography.html)
 
 ## 2026-12-26 20:13 ET · Google Business Profile, local search and reviews
-- Finding: Google assigns the verification method; owners cannot pick. Video verification is one unedited phone recording of at least 30 seconds showing street signs, signage matching the profile name, and proof of management such as a register or branded van. Review takes up to five business days.
+- Finding: Google picks the verification method, not the owner. Video verification is one unedited phone recording, 30 seconds or longer, showing street signs, signage matching the profile name, and proof of management such as a register. Review takes up to five business days.
 - Why it matters for JDX: New shops fail by recording unplanned, then stay unverified through opening week.
-- Try this: In Care + Growth onboarding, give owners a three-shot list (street, sign, register) before they record, and avoid name or address edits afterward.
+- Try this: In Care + Growth onboarding, give owners a three-shot list (street, sign, register) before they record.
 - Sources: Verify your business with a video recording (https://support.google.com/business/answer/14271705?hl=en); Verify your business on Google (https://support.google.com/business/answer/7107242?hl=en-GB)
