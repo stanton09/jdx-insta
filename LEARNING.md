@@ -285,7 +285,7 @@
 - Sources: Verify your business with a video recording (https://support.google.com/business/answer/14271705?hl=en); Verify your business on Google (https://support.google.com/business/answer/7107242?hl=en-GB)
 
 ## 2026-12-27 08:15 ET · Local market
-- Finding: A Dec. 17 report says a five-shop North Jersey bagel chain leased 1,846 square feet in Somerville Town Center, off West Main, with no opening date. It had four shops in May 2023. The only Instagram linked was the landlord's.
+- Finding: A Dec. 17 report says a five-shop bagel chain leased space in Somerville Town Center, off West Main, with no opening date. It had four shops in May 2023. The only Instagram linked was the landlord's.
 - Why it matters for JDX: Downtown independents will soon share the block with a multi-town brand.
-- Try this: Draft a Somerville Reel, placeholder name only, hooked on "A chain is opening down the block. What do regulars find when they search your name?"
+- Try this: Draft a Somerville Reel, placeholder name only: "A chain is opening down the block. What shows when regulars search your name?"
 - Sources: Gabe's Bagels Expands To Open New Location In Somerville (https://patch.com/new-jersey/bridgewater/gabes-bagels-expands-open-new-location-somerville); Gabe's Bagels Opens First Somerset County Location In Bridgewater (https://patch.com/new-jersey/bridgewater/gabes-bagels-opens-first-somerset-county-location-bridgewater)
