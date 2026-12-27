@@ -289,3 +289,9 @@
 - Why it matters for JDX: Downtown independents will soon share the block with a multi-town brand.
 - Try this: Draft a Somerville Reel, placeholder name only: "A chain is opening down the block. What shows when regulars search your name?"
 - Sources: Gabe's Bagels Expands To Open New Location In Somerville (https://patch.com/new-jersey/bridgewater/gabes-bagels-expands-open-new-location-somerville); Gabe's Bagels Opens First Somerset County Location In Bridgewater (https://patch.com/new-jersey/bridgewater/gabes-bagels-opens-first-somerset-county-location-bridgewater)
+
+## 2026-12-27 10:07 ET · What small local businesses struggle with online
+- Finding: Intuit QuickBooks' 2026 late payments report says 59% of small businesses hold invoices 30-plus days overdue, about $17.7K each on average; firms asking for payment right away were far less likely to be owed. Bluevine's February 2026 survey of 1,052 owners found 17% missed or nearly missed payroll over late payers.
+- Why it matters for JDX: For trades and service shops, the site can collect money, not only leads.
+- Try this: Offer a pay-at-booking or deposit step, plus a pay-online link for invoices, on service-business builds.
+- Sources: Small Business Late Payments Report 2026 (https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2026/); Small business late payment gaps (https://www.bluevine.com/blog/small-business-late-payment-gaps)
