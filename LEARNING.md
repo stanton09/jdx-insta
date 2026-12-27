@@ -297,7 +297,7 @@
 - Sources: Small Business Late Payments Report 2026 (https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2026/); Small business late payment gaps (https://www.bluevine.com/blog/small-business-late-payment-gaps)
 
 ## 2026-12-27 12:12 ET · Instagram and short-video craft
-- Finding: Reports dated Oct. 19 and 23 say Instagram stopped letting accounts link Reels into a series on Oct. 28, 2026, to simplify Reels. The link button, added August 2025, sent viewers to the next part. Neither report says what happened to existing links.
-- Why it matters for JDX: Our fixed-day series cannot lean on an in-app "next part" button.
-- Try this: Make each series Reel recognizable alone: same mono label naming the series and day on frame one, the day in the caption, and one pinned Reel per series.
+- Finding: Reports dated Oct. 19 and 23 say Instagram ended linking Reels into a series on Oct. 28, 2026. The button, added August 2025, sent viewers to the next part. Neither says what happened to existing links.
+- Why it matters for JDX: Our fixed-day series cannot lean on a "next part" button.
+- Try this: Open each series Reel with the same mono label naming the series and day, and pin one Reel per series.
 - Sources: Meta Adds Audio Links, Trending Insights and Reference Reels to Edits, Drops Series Linking (https://www.netinfluencer.com/meta-adds-audio-links-trending-insights-and-reference-reels-to-edits-drops-series-linking/); Instagram Is Removing Reels Series Linking Starting October 28 (https://www.selfemployed.com/news/instagram-removes-reels-series-linking-october-28-2026/)
