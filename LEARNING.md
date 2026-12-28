@@ -331,3 +331,9 @@
 - Why it matters for JDX: New Route 202 kitchens are launching with a profile, not a site of their own.
 - Try this: Draft a Bridgewater Reel, placeholder name only: "Opened this fall. Where does 'menu' take people who search your name?"
 - Sources: New Restaurants in Somerset County NJ: Fall 2026 (https://shopyourcounty.com/nj/somerset/new-restaurants-somerset-county/); Bridgewater Business News (https://patch.com/new-jersey/bridgewater/business)
+
+## 2026-12-28 10:10 ET · What small local businesses struggle with online
+- Finding: A Clym article (Oct. 15, 2026) cites UsableNet: about two in three website accessibility suits through mid-June hit firms under $50 million in revenue; EcomBack counted 334 restaurant and food cases in Q1. AudioEye says 38% of companies sued in 2025 already had an accessibility tool. Both authors sell such tools.
+- Why it matters for JDX: Menus and ordering pages are where suits cluster, and an add-on tool did not prevent them.
+- Try this: Fix contrast, alt text, form labels and keyboard use in the build; never sell a widget as the fix.
+- Sources: Website accessibility lawsuits are rising (https://stacker.com/stories/small-business/website-accessibility-lawsuits-are-rising-and-smaller-businesses-are); Nearly 4 in 10 businesses sued already had a solution (https://stacker.com/stories/small-business/nearly-4-10-businesses-sued-accessibility-already-had-solution-heres-what)
