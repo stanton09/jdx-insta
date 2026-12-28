@@ -349,3 +349,9 @@
 - Why it matters for JDX: A regular ordering lunch should not hit a sign-up wall.
 - Try this: On ordering and booking builds, put a "Checkout as guest" button first and offer the account on the confirmation page.
 - Sources: Baymard: guest checkout prominence (https://baymard.com/research-articles/make-guest-checkout-prominent); Baymard: delayed account creation (https://baymard.com/research-articles/delayed-account-creation)
+
+## 2026-12-28 16:08 ET · How other agencies position, package and price
+- Finding: National hosts quote a monthly figure that is really an annual prepay. One lists managed WordPress at $14.99 a month for year one, the full term charged at checkout, auto-renewing at $19.99. Another shows $6.99 on a 12-month term; its page (copy read from Oct. 12) states no renewal rate.
+- Why it matters for JDX: Our $29 Hosting is month to month at one price, which a quick glance at their headline numbers hides.
+- Try this: On the site's Hosting block, add one line: "$29 a month. Same price next year. Billed monthly."
+- Sources: Managed WordPress Hosting (https://www.dreamhost.com/wordpress/managed-wp-hosting/?id=6877); WordPress Hosting (https://www.godaddy.com/hosting/wordpress-hosting.md)
