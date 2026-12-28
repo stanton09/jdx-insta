@@ -319,3 +319,9 @@
 - Why it matters for JDX: Our signature assets are all visual; the music changes every post.
 - Try this: Make one short upbeat sound for the end-card tile and reuse it on every Reel (possible BRAND.md signature-asset addition, Jesse's pick).
 - Sources: The Power of You (https://www.ipsos.com/en-uk/power-you-why-distinctive-brand-assets-are-driving-force-creative-effectiveness); Small sounds, big impact (https://digitalcommons.uri.edu/cba_facpubs/491)
+
+## 2026-12-27 20:07 ET · Google Business Profile, local search and reviews
+- Finding: A profile has one primary owner; managers can edit details, post and reply to reviews but cannot add people or delete the profile. Anyone newly added waits seven days before removing users or taking primary ownership. A claimed profile's current owner gets three days to answer an access request.
+- Why it matters for JDX: Shops often learn a past agency or former employee still owns their profile.
+- Try this: In onboarding, the shop stays primary owner and adds us as manager; note the role in our handover sheet.
+- Sources: Manage your Business Profile owners & managers (https://support.google.com/business/answer/3403100?hl=en); Request ownership of a Business Profile (https://support.google.com/business/answer/4566671?hl=en)
