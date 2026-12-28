@@ -325,3 +325,9 @@
 - Why it matters for JDX: Shops often learn a past agency or former employee still owns their profile.
 - Try this: In onboarding, the shop stays primary owner and adds us as manager; note the role in our handover sheet.
 - Sources: Manage your Business Profile owners & managers (https://support.google.com/business/answer/3403100?hl=en); Request ownership of a Business Profile (https://support.google.com/business/answer/4566671?hl=en)
+
+## 2026-12-28 08:13 ET · Local market
+- Finding: A Somerset County roundup (updated Dec. 7) lists five 2026 restaurant openings in Bridgewater and Hillsborough. For two, the only link given is an Instagram profile; a third points to a third-party ordering page. Patch's Bridgewater business page also headlines a new breakfast cafe and a wine bar.
+- Why it matters for JDX: New Route 202 kitchens are launching with a profile, not a site of their own.
+- Try this: Draft a Bridgewater Reel, placeholder name only: "Opened this fall. Where does 'menu' take people who search your name?"
+- Sources: New Restaurants in Somerset County NJ: Fall 2026 (https://shopyourcounty.com/nj/somerset/new-restaurants-somerset-county/); Bridgewater Business News (https://patch.com/new-jersey/bridgewater/business)
