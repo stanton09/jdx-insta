@@ -345,7 +345,7 @@
 - Sources: Instagram Image Size Guide 2026 (https://buffer.com/resources/instagram-image-size/); Instagram Reels cover (https://blog.hootsuite.com/instagram-reels-cover/)
 
 ## 2026-12-28 14:10 ET · Web design and conversion craft
-- Finding: Baymard's benchmark found 47% of stores do not make guest checkout the most visible choice; testers missed it as a text link, below sign-in, or shown only after typing an email (January 2023). A September 2023 article says 42% push account creation before the order is placed.
+- Finding: Baymard's benchmark found 47% of stores do not make guest checkout the most visible choice; testers missed it as a text link, below sign-in, or shown only after an email (January 2023). A September 2023 article says 42% push account creation before the order is placed.
 - Why it matters for JDX: A regular ordering lunch should not hit a sign-up wall.
 - Try this: On ordering and booking builds, put a "Checkout as guest" button first and offer the account on the confirmation page.
-- Sources: Make "Guest Checkout" the Most Prominent Option (https://baymard.com/research-articles/make-guest-checkout-prominent); Delay Account Creation Until the Confirmation Step (https://baymard.com/research-articles/delayed-account-creation)
+- Sources: Baymard: guest checkout prominence (https://baymard.com/research-articles/make-guest-checkout-prominent); Baymard: delayed account creation (https://baymard.com/research-articles/delayed-account-creation)
