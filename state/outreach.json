@@ -2,7 +2,7 @@
  "downtownsomerville": {
   "id": "17841401462197391",
   "biography": "Official account of the Downtown Somerville Alliance. Downtown Somerville NJ is known for its events, arts & culture, retail, and dining experiences 💙",
-  "followers_count": 23999,
+  "followers_count": 24012,
   "media_count": 3015,
   "name": "Downtown Somerville Alliance",
   "username": "downtownsomerville",
@@ -34,7 +34,7 @@
  "scbpartnership": {
   "id": "17841401944524752",
   "biography": "Elevating business. Building community.\n ✨ Events • Connections • Opportunities\n 🗓️ 130+ annual events 📍 Somerset County, NJ\n Learn more ↓",
-  "followers_count": 1918,
+  "followers_count": 1919,
   "media_count": 1351,
   "name": "Somerset County Business Partnership",
   "username": "scbpartnership",
@@ -66,8 +66,8 @@
  "redbank_nj": {
   "id": "17841400002854805",
   "biography": "Free Parking Downtown Every Sunday!",
-  "followers_count": 24167,
-  "media_count": 2827,
+  "followers_count": 24172,
+  "media_count": 2828,
   "name": "Red Bank RiverCenter",
   "username": "redbank_nj",
   "website": "http://redbank.org",
@@ -98,7 +98,7 @@
  "esposraritannj": {
   "id": "17841411581850289",
   "biography": "🍷🍸🍝🥩🧀🥖\nSince 1974\nOld School NJ Italian-American 🇮🇹🇺🇸",
-  "followers_count": 9527,
+  "followers_count": 9552,
   "media_count": 1807,
   "name": "Espo’s Restaurant & Bar",
   "username": "esposraritannj",
@@ -193,7 +193,7 @@
  "ospreylaneboutique": {
   "id": "17841452286899477",
   "biography": "🤍 Here to find the Osprey in you 🤍\n*Located in Downtown Somerville, NJ💕\n*Mobile Boutique\n*Women’s clothing and accessories\n*We carry sizes XS-3X",
-  "followers_count": 3200,
+  "followers_count": 3196,
   "media_count": 976,
   "name": "Osprey Lane Boutique",
   "username": "ospreylaneboutique",
@@ -225,7 +225,7 @@
  "opalescencesalon": {
   "id": "17841451125353377",
   "biography": "🏆Central NJ Best Hair Salon 2023 + 2025\n📍 Somerville, NJ\n♻️ eco conscious sustainable salon\n⚡️ gender free | gratuity free | hourly pricing",
-  "followers_count": 3520,
+  "followers_count": 3523,
   "media_count": 1175,
   "name": "NJ Sustainable Hair Salon",
   "username": "opalescencesalon",
@@ -288,7 +288,7 @@
  "catcetera_nj": {
   "id": "17841457270343654",
   "biography": "Somerset county’s first cat lounge! \nBookings available on our website. \nWe are located at:\n44 W Somerset St.\nSuite B\nRaritan NJ, 08869",
-  "followers_count": 4240,
+  "followers_count": 4235,
   "media_count": 165,
   "name": "catcetera cat lounge",
   "username": "catcetera_nj",
@@ -320,12 +320,19 @@
  "theatlantichousenj": {
   "id": "17841405739591498",
   "biography": "Rooftop Restaurant and Bar. Fresh local fare. Amazing cocktails. \n67 First Avenue Atlantic Highlands NJ 07716\n848-300-2408",
-  "followers_count": 7861,
-  "media_count": 933,
+  "followers_count": 7866,
+  "media_count": 934,
   "name": "The Atlantic House",
   "username": "theatlantichousenj",
   "website": "https://www.theatlantichousenj.com/",
   "media": [
+   {
+    "id": "17951038962086929",
+    "caption": "The days between Christmas and New Year’s resolutions call for a Salted Caramel Martini, at The Atlantic House ✨",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhdfowTMXo4/",
+    "timestamp": "2026-12-27T17:45:53+0000"
+   },
    {
     "id": "18098072078196155",
     "caption": "Merry Christmas from The Atlantic House! ❤️🎄 Hope your day is filled with laughter, love, and all the little things that make the season special. Cheers to a wonderful holiday!",
@@ -339,20 +346,13 @@
     "media_type": "IMAGE",
     "permalink": "https://www.instagram.com/p/DhTbf4Zsgq0/",
     "timestamp": "2026-12-23T19:57:40+0000"
-   },
-   {
-    "id": "18119168498112519",
-    "caption": "Cheers to the holidays and the year ahead! 🥂✨ Take note of our holiday hours at The Atlantic House and Casa Calaveras as we celebrate the season. We look forward to seeing you!",
-    "media_type": "CAROUSEL_ALBUM",
-    "permalink": "https://www.instagram.com/p/DhQg-hkoAcd/",
-    "timestamp": "2026-12-22T16:46:42+0000"
    }
   ]
  },
  "stradapizzabar": {
   "id": "17841448921813134",
   "biography": "woodfired italian dishes by @chefkenmansfield",
-  "followers_count": 9581,
+  "followers_count": 9588,
   "media_count": 214,
   "name": "| strada |",
   "username": "stradapizzabar",
