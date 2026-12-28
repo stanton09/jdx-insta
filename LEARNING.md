@@ -337,3 +337,9 @@
 - Why it matters for JDX: Suits cluster on food sites, and add-on tools did not prevent them.
 - Try this: Fix contrast, alt text, form labels and keyboard use in the build; never sell a widget as the fix.
 - Sources: Website accessibility lawsuits are rising (https://stacker.com/stories/small-business/website-accessibility-lawsuits-are-rising-and-smaller-businesses-are); Nearly 4 in 10 sued businesses had a solution (https://stacker.com/stories/small-business/nearly-4-10-businesses-sued-accessibility-already-had-solution-heres-what)
+
+## 2026-12-28 12:10 ET · Instagram and short-video craft
+- Finding: A Reel cover is made at 1080x1920, but the profile grid shows only a 3:4 slice; the full frame appears only under the Reels tab (Buffer, March 2026). Hootsuite's guide, modified Oct. 2, says the cover and its grid crop can be changed after posting via Edit, then Cover.
+- Why it matters for JDX: A cover line set near the top or bottom gets cut off on our grid.
+- Try this: Keep each cover's hook line, three or four words, inside the middle 3:4 area, check the grid preview, and re-crop older Reels.
+- Sources: Instagram Image Size Guide 2026 (https://buffer.com/resources/instagram-image-size/); Instagram Reels cover (https://blog.hootsuite.com/instagram-reels-cover/)
