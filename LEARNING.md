@@ -357,7 +357,7 @@
 - Sources: Managed WordPress Hosting (https://www.dreamhost.com/wordpress/managed-wp-hosting/?id=6877); WordPress Hosting (https://www.godaddy.com/hosting/wordpress-hosting.md)
 
 ## 2026-12-28 18:08 ET · Motion, sound and storytelling for 15-second videos
-- Finding: The Story Spine, an eight-line outline Kenn Adams devised in the late 1980s and later taught to Pixar's writers (NPR, June 2026), runs: a routine, one disruption, events that each cause the next, a climax, a changed routine. A 2024 guide stresses every middle beat must result from the one before.
-- Why it matters for JDX: Our Reels have a scene and a reveal, but the beats between can feel unlinked.
-- Try this: Before storyboarding, write each Reel as four lines: every day, but one day, because of that, ever since. Cut any shot that fits no line.
+- Finding: The Story Spine, Kenn Adams's eight-line outline from the late 1980s, later taught to Pixar's writers (NPR, June 2026), runs: routine, disruption, events that each cause the next, climax, changed routine. A 2024 guide stresses each middle beat must follow from the last.
+- Why it matters for JDX: Our Reels have a scene and a reveal; beats between can feel unlinked.
+- Try this: Write each Reel as four lines first: every day, but one day, because of that, ever since. Cut shots fitting none.
 - Sources: Meet the creator of the Story Spine (https://www.npr.org/transcripts/nx-s1-5750619); Story Spine (https://www.tckpublishing.com/story-spine/)
