@@ -385,3 +385,9 @@
 - Why it matters for JDX: A typo in a client's Story no longer means deleting it.
 - Try this: Add to our social checklist: reopen each Story within 10 minutes and check town tag, price and link.
 - Sources: You Can Now Edit an Instagram Story After Posting (https://metricool.com/edit-instagram-stories/); Instagram Now Allows Stories to Be Edited (https://www.techtimes.com/articles/331081/20261119/instagram-now-allows-stories-edited-without-deleting-it-theres-catch.htm)
+
+## 2026-12-29 14:08 ET · Web design and conversion craft
+- Finding: Google's click-to-call guide (last updated 2014) says to wrap every phone number in a tel: link with country code instead of trusting phones to detect it. NN/g's mobile testing (January 2014) found people picked locations faster from a list showing distance; maps suit single-location pages and directions.
+- Why it matters for JDX: Calls and directions are what a local shop's mobile visitors want.
+- Try this: On client builds, link every phone number and address, and tap both on a real phone before launch.
+- Sources: Click to Call (https://web.dev/articles/click-to-call); Maps and Location Finders on Mobile Devices (https://www.nngroup.com/articles/mobile-maps-locations/)
