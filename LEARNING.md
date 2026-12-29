@@ -367,3 +367,9 @@
 - Why it matters for JDX: Distance is fixed; a complete profile, replies and links are workable.
 - Try this: In Care + Growth, run a monthly profile check and add LocalBusiness markup with hours to every build. Never promise position.
 - Sources: Tips to improve your local ranking (https://support.google.com/business/answer/7091?hl=en); LocalBusiness structured data (https://developers.google.com/search/docs/appearance/structured-data/local-business)
+
+## 2026-12-29 08:14 ET · Local market
+- Finding: Red Bank RiverCenter's year-end guide (Dec. 26 to Jan. 3) lists 27 downtown businesses with after-Christmas deals; several discounts apply only if the shopper mentions RiverCenter. Neither the guide nor the Dec. 26 news write-up links to any shop's own site or Instagram.
+- Why it matters for JDX: Shoppers who read the list must search each shop by name to check hours.
+- Try this: Draft a Red Bank Reel, placeholder name only: "You made the downtown deals list. What comes up when they search your name?"
+- Sources: Businesses keep holidays rolling with post-Christmas deals (https://redbankgreen.com/2026/12/businesses-offer-year-end-blowouts12232026); Year-End Sales & Celebrations Guide (https://www.redbank.org/events/year-end-sales-celebrations-guide/)
