@@ -381,7 +381,7 @@
 - Sources: 2026 Small Business Digital Adoption Report (https://intandem.vcita.com/content-hub/the-2026-small-business-digital-adoption-report); 2026 Small Business Owner Perspective Survey (https://www.usbank.com/SBOsurvey.html)
 
 ## 2026-12-29 12:12 ET · Instagram and short-video craft
-- Finding: Since Nov. 18, 2026 a posted Story can be fixed for 15 minutes: text, music, stickers and drawings, not the photo or clip. Views and replies stay, but an "Edited" label shows and existing reshares are removed (Metricool, Nov. 20; Tech Times, Nov. 19).
-- Why it matters for JDX: A typo in a client's Story no longer means deleting it and losing its views.
-- Try this: Add a step to our social checklist: reopen each Story within 10 minutes, check town tag, price and link; post a follow-up slide if a price changed.
+- Finding: Since Nov. 18, 2026 a posted Story can be fixed for 15 minutes: text, music, stickers and drawings, not the photo or clip. Views stay, but an "Edited" label shows and existing reshares are removed.
+- Why it matters for JDX: A typo in a client's Story no longer means deleting it.
+- Try this: Add to our social checklist: reopen each Story within 10 minutes and check town tag, price and link.
 - Sources: You Can Now Edit an Instagram Story After Posting (https://metricool.com/edit-instagram-stories/); Instagram Now Allows Stories to Be Edited (https://www.techtimes.com/articles/331081/20261119/instagram-now-allows-stories-edited-without-deleting-it-theres-catch.htm)
