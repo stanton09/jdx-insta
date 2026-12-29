@@ -391,3 +391,9 @@
 - Why it matters for JDX: Calls and directions are what a local shop's mobile visitors want.
 - Try this: On client builds, link every phone number and address, and tap both on a real phone before launch.
 - Sources: Click to Call (https://web.dev/articles/click-to-call); Maps and Location Finders on Mobile Devices (https://www.nngroup.com/articles/mobile-maps-locations/)
+
+## 2026-12-29 16:08 ET · How other agencies position, package and price
+- Finding: A government small-business guide (June 2025) tells owners to get in writing that the domain, site and logins pass to them, and how the agreement ends. One national agency's terms page promises no term contracts and 30-day notice, with content and front-end files portable; its platform stays behind, and domain and logins go unmentioned.
+- Why it matters for JDX: Shops rarely state what a departing client actually leaves with.
+- Try this: Add a "If you leave" line to our care page: domain, content, logins, timing.
+- Sources: 7 things to do before you sign up for a new website (https://www.smallbusiness.wa.gov.au/blog/7-things-do-you-sign-new-website); Terms and Conditions (https://www.ciwebgroup.com/terms-and-conditions)
