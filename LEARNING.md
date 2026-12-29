@@ -397,3 +397,9 @@
 - Why it matters for JDX: Shops rarely state what a departing client actually leaves with.
 - Try this: Add an "If you leave" line to our care page: domain, content, logins, timing.
 - Sources: 7 things to do before you sign up for a new website (https://www.smallbusiness.wa.gov.au/blog/7-things-do-you-sign-new-website); Terms and Conditions (https://www.ciwebgroup.com/terms-and-conditions)
+
+## 2026-12-29 18:08 ET · Motion, sound and storytelling for 15-second videos
+- Finding: In a split edit, sound and picture change at different moments. Vimeo's guide (updated Aug. 10, 2026) says a J-cut, next shot's audio arriving first, builds anticipation; an L-cut, old audio continuing over new picture, holds the feeling. Adobe suggests J-cuts for intros.
+- Why it matters for JDX: Our push-in lands harder if the ear gets there before the eye.
+- Try this: On the next Reel, start the site reveal's sound (a click, the music lift) a few frames before the push-in cut, then compare retention.
+- Sources: How and when to make J-cuts and L-cuts (https://vimeo.com/blog/post/guide-to-film-cuts); J-cut and L-cut (https://www.adobe.com/creativecloud/video/discover/j-cut-and-l-cut)
