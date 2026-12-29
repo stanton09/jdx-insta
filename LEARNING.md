@@ -361,3 +361,9 @@
 - Why it matters for JDX: Our Reels have a scene and a reveal; beats between can feel unlinked.
 - Try this: Write each Reel as four lines first: every day, but one day, because of that, ever since. Cut shots fitting none.
 - Sources: Meet the creator of the Story Spine (https://www.npr.org/transcripts/nx-s1-5750619); Story Spine (https://www.tckpublishing.com/story-spine/)
+
+## 2026-12-28 20:08 ET · Google Business Profile, local search and reviews
+- Finding: Google says local ranking rests on relevance (how well the profile fits the search), distance from the searcher, and prominence, which draws on review count and how many sites link to the business. It cannot be bought or requested. Separately, site markup needs only name and address, with no guarantee it shows.
+- Why it matters for JDX: Distance is fixed; a complete profile, replies and links are workable.
+- Try this: In Care + Growth, run a monthly profile check and add LocalBusiness markup with hours to every build. Never promise position.
+- Sources: Tips to improve your local ranking (https://support.google.com/business/answer/7091?hl=en); LocalBusiness structured data (https://developers.google.com/search/docs/appearance/structured-data/local-business)
