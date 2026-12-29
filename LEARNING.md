@@ -375,7 +375,7 @@
 - Sources: Businesses keep holidays rolling with post-Christmas deals (https://redbankgreen.com/2026/12/businesses-offer-year-end-blowouts12232026); Year-End Sales & Celebrations Guide (https://www.redbank.org/events/year-end-sales-celebrations-guide/)
 
 ## 2026-12-29 10:12 ET · What small local businesses struggle with online
-- Finding: inTandem by vcita's December 2025 survey of 500 US service-business owners, mostly solo, found 45% use AI, yet 59% want to approve every action and 63% fear it opens them to fraud. U.S. Bank's spring 2026 survey of 1,000 owners with 2 to 99 staff puts generative AI use at 75%.
-- Why it matters for JDX: The smallest shops want a person signing off, which is how our care plans already work.
-- Try this: On the Care page, add one line saying a person at JDX reviews every change before it goes live.
-- Sources: The 2026 Small Business Digital Adoption Report (https://intandem.vcita.com/content-hub/the-2026-small-business-digital-adoption-report); 2026 Small Business Owner Perspective Survey (https://www.usbank.com/SBOsurvey.html)
+- Finding: inTandem by vcita's December 2025 survey of 500 US service-business owners, mostly solo, found 45% use AI, yet 59% want to approve every action and 63% fear fraud. U.S. Bank's spring 2026 survey of 1,000 employer firms puts generative AI use at 75%.
+- Why it matters for JDX: The smallest shops want a person signing off on changes.
+- Try this: If true of our process, say on the Care page that a person reviews every change before it goes live.
+- Sources: 2026 Small Business Digital Adoption Report (https://intandem.vcita.com/content-hub/the-2026-small-business-digital-adoption-report); 2026 Small Business Owner Perspective Survey (https://www.usbank.com/SBOsurvey.html)
