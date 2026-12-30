@@ -441,7 +441,7 @@
 - Sources: Pricing (https://www.99dollarsocial.com/pricing); How Much Does Social Media Management Cost? (https://sociallyin.com/pricing)
 
 ## 2026-12-30 18:09 ET · Motion, sound and storytelling for 15-second videos
-- Finding: Adorama's levels guide (updated Dec. 1, 2026) puts dialogue at -12 to -6 dB, effects at -15 to -10 and background music at -25 to -18, dipped further under speech. Descript's guide (updated July 29, 2026) agrees on dialogue and suggests peaks near -6 dB.
-- Why it matters for JDX: A reveal sound or spoken line only lands if the music sits well beneath it.
-- Try this: Before approval, play each Reel on a phone speaker at half volume; if the line or reveal sound is not clear, lower the music.
+- Finding: Adorama's levels guide (updated Dec. 1, 2026) puts dialogue at -12 to -6 dB, effects at -15 to -10 and background music at -25 to -18, dipped further under speech. Descript's guide (updated July 29, 2026) agrees on dialogue.
+- Why it matters for JDX: A reveal sound or spoken line only lands if the music sits beneath it.
+- Try this: Before approval, play each Reel on a phone speaker; if the line or reveal sound is unclear, lower the music.
 - Sources: Mastering Audio Levels (https://www.adorama.com/alc/mastering-audio-levels/); How to set the perfect audio levels for video (https://www.descript.com/blog/article/how-to-set-the-perfect-audio-levels-for-video)
