@@ -405,7 +405,7 @@
 - Sources: How and when to make J-cuts and L-cuts (https://vimeo.com/blog/post/guide-to-film-cuts); J-cut and L-cut (https://www.adobe.com/creativecloud/video/discover/j-cut-and-l-cut)
 
 ## 2026-12-29 20:07 ET · Google Business Profile, local search and reviews
-- Finding: Google profile posts come as updates, offers and events and can be scheduled or set to repeat; undated posts are archived after six months. A phone number in the text may get a post rejected. One link per social platform can be added, with no click data.
+- Finding: Google profile posts (updates, offers, events) can be scheduled or repeated; undated ones are archived after six months, and a phone number in the text may get one rejected. Profiles take one link per social platform.
 - Why it matters for JDX: A shop's weekly Instagram idea can also sit on its Google profile.
-- Try this: In Social plans, schedule one Google update per week from that week's post, and add the shop's Instagram link to its profile.
+- Try this: In Social plans, schedule a weekly Google update from that week's post and add the shop's Instagram link.
 - Sources: Create & manage posts on your Business Profile (https://support.google.com/business/answer/7342169?hl=en); Manage your social media links (https://support.google.com/business/answer/13580646?hl=en)
