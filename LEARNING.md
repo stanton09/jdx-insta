@@ -433,3 +433,9 @@
 - Why it matters for JDX: Restaurants and salons often post menus or price lists as PDFs.
 - Try this: On every build, put menus and price lists on a real page; link a PDF only as a print copy.
 - Sources: PDF: Unfit for Human Consumption (https://www.nngroup.com/articles/pdf-unfit-for-human-consumption-original/); Why GOV.UK content should be published in HTML and not PDF (https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/)
+
+## 2026-12-30 16:08 ET · How other agencies position, package and price
+- Finding: Who answers comments and messages is often left out of social packages. One national budget seller (10 to 30 posts for $99 to $279 a month, one channel) states that replies stay with the owner. An agency's pricing guide (May 8, 2026) says entry retainers carry only light monitoring.
+- Why it matters for JDX: Owners may assume "management" means someone answers their customers.
+- Try this: On the Social block, add one line stating who replies to comments and messages, and how fast if it is us.
+- Sources: Pricing (https://www.99dollarsocial.com/pricing); How Much Does Social Media Management Cost? (https://sociallyin.com/pricing)
