@@ -427,3 +427,9 @@
 - Why it matters for JDX: Our hashtags should say town and trade, nothing more.
 - Try this: Use at most three tags per post, e.g. the town plus the trade shown; suggest adding this to BRAND.md.
 - Sources: Instagram Implements New Limits on Hashtag Use (https://www.socialmediatoday.com/news/instagrams-implementing-new-limits-on-hashtag-use/808309/); Instagram puts a limit on hashtag usage (https://betanews.com/article/instagram-puts-a-limit-on-hashtag-usage)
+
+## 2026-12-30 14:08 ET · Web design and conversion craft
+- Finding: NN/g's Jakob Nielsen (July 2003, restated in 2020) found PDFs suit printing, not screens: paper-sized layouts mean tiny text, awkward scrolling and no site navigation. The UK government's digital team (July 2018) adds that PDFs do not reflow on phones, go stale and are harder to make accessible.
+- Why it matters for JDX: Many restaurants and salons still post the menu or price list as a PDF.
+- Try this: On every build, put menus and price lists on a real page; link a PDF only as a print copy.
+- Sources: PDF: Unfit for Human Consumption (https://www.nngroup.com/articles/pdf-unfit-for-human-consumption-original/); Why GOV.UK content should be published in HTML and not PDF (https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/)
