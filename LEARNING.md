@@ -417,7 +417,7 @@
 - Sources: What Opened In Monmouth County In 2026? (https://patch.com/new-jersey/freehold/what-opened-monmouth-county-2026-look-new-businesses); 47 Businesses that Opened at the Jersey Shore in 2026 (https://thelocalgirl.com/jerseyshore/jersey-shore-nj-new-businesses-2026/)
 
 ## 2026-12-30 10:07 ET · What small local businesses struggle with online
-- Finding: NFIB's 2025 technology survey (about 520 owners) found 82% have a website, 66% among those with no employees, yet only 19% of site owners take payment through it. PYMNTS (Aug. 24, 2026), drawing on 23 surveys through February 2026, reports 57% of small firms sell through their own site.
-- Why it matters for JDX: Having a site is common; a site that takes money or deposits is the gap.
-- Try this: On each care check-in, ask whether a deposit, gift card or pay-ahead link would save the owner phone time.
+- Finding: NFIB's 2025 technology survey (about 520 owners) found 82% have a website, 66% among those with no employees, yet only 19% of site owners take payment through it. PYMNTS (Aug. 24, 2026) puts own-site selling at 57% of small firms.
+- Why it matters for JDX: Sites are common; sites that take payment are the gap.
+- Try this: On each care check-in, ask whether a deposit or pay-ahead link would save phone time.
 - Sources: Small Business and Technology 2025 (https://www.nfib.com/wp-content/uploads/2025/06/2025-NFIB-Technology-Survey.pdf); 57% of SMBs Now Sell Through Their Own Websites (https://www.pymnts.com/smbs/2026/57-percent-of-smbs-now-sell-through-their-own-websites/)
