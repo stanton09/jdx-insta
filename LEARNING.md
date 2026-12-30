@@ -421,3 +421,9 @@
 - Why it matters for JDX: Sites are common; sites that take payment are the gap.
 - Try this: On each care check-in, ask whether a deposit or pay-ahead link would save phone time.
 - Sources: Small Business and Technology 2025 (https://www.nfib.com/wp-content/uploads/2025/06/2025-NFIB-Technology-Survey.pdf); 57% of SMBs Now Sell Through Their Own Websites (https://www.pymnts.com/smbs/2026/57-percent-of-smbs-now-sell-through-their-own-websites/)
+
+## 2026-12-30 12:07 ET · Instagram and short-video craft
+- Finding: In December 2025 Instagram began capping captions on posts and Reels at five hashtags, advising a few specific tags over many generic ones; it says tags like #reels or #explore do not help and can hurt. Adam Mosseri had already said hashtags label a post's subject but do not add reach.
+- Why it matters for JDX: Our hashtags should say town and trade, nothing more.
+- Try this: Use at most three tags per post, e.g. the town plus the trade shown; suggest adding this to BRAND.md.
+- Sources: Instagram Implements New Limits on Hashtag Use (https://www.socialmediatoday.com/news/instagrams-implementing-new-limits-on-hashtag-use/808309/); Instagram puts a limit on hashtag usage (https://betanews.com/article/instagram-puts-a-limit-on-hashtag-usage)
