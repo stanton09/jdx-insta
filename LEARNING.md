@@ -459,7 +459,7 @@
 - Sources: Larken Associates welcomes tanning, wellness concept (https://re-nj.com/larken-associates-tanning-wellness-concept-to-somerset-county-retail-center/); Sunbelievable (https://www.mapquest.com/us/new-jersey/sunbelievable-345888210)
 
 ## 2026-12-31 10:08 ET · What small local businesses struggle with online
-- Finding: Constant Contact's holiday report (Nov. 3, 2026; 1,800-plus owners, five countries) says over 70% have no plan to invite new holiday shoppers onto an email list or loyalty program; 39% plan new-year follow-up emails. Its June 2025 survey of 2,500 found 41% struggle to get emails opened or clicked.
+- Finding: Constant Contact's holiday report (Nov. 3, 2026; 1,800-plus owners) says over 70% have no plan to invite new holiday shoppers onto an email list or loyalty program; 39% plan new-year follow-up emails. Its June 2025 survey of 2,500 found 41% struggle to get emails opened.
 - Why it matters for JDX: December's new customers leave no way to be reached again.
-- Try this: In January, offer each Care client a plain email signup at the booking or checkout step.
+- Try this: In January, offer each Care client an email signup at booking or checkout.
 - Sources: Small Businesses Will Win New Holiday Customers They Aren't Prepared to Keep (https://www.webull.com/news/15860201163365376); SMB Email Haze (https://www.mediapost.com/publications/article/408665/smb-email-haze-they-say-its-effective-but-many.html)
