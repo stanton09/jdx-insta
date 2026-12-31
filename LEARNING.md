@@ -465,7 +465,7 @@
 - Sources: Small Businesses Will Win New Holiday Customers They Aren't Prepared to Keep (https://www.webull.com/news/15860201163365376); SMB Email Haze (https://www.mediapost.com/publications/article/408665/smb-email-haze-they-say-its-effective-but-many.html)
 
 ## 2026-12-31 12:08 ET · Instagram and short-video craft
-- Finding: On Dec. 2, 2026 Instagram said AI images, video or audio that could pass for real must carry its AI label; unlabeled ones lose recommendations, and repeat cases can cost the whole profile. Cartoons, animation and minor AI edits are exempt. Instagram says the label itself does not cut reach.
+- Finding: On Dec. 2, 2026 Instagram said AI images, video or audio that could pass for real must carry its AI label; unlabeled ones lose recommendations, as can repeat offenders' whole profiles. Cartoons, animation and minor AI edits are exempt; the label itself does not cut reach.
 - Why it matters for JDX: A photoreal generated opening scene could quietly cap a Reel's reach.
-- Try this: Before approval, label any Reel with a realistic generated scene; suggest adding this check to BRAND.md.
+- Try this: Label any Reel with a realistic generated scene; suggest adding this check to BRAND.md.
 - Sources: Instagram cracks down on undisclosed realistic AI-generated content (https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/); Instagram will stop recommending unlabelled realistic AI posts (https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations)
