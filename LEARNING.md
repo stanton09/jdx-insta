@@ -445,3 +445,9 @@
 - Why it matters for JDX: A reveal sound or spoken line only lands if the music sits beneath it.
 - Try this: Before approval, play each Reel on a phone speaker; if the line or reveal sound is unclear, lower the music.
 - Sources: Mastering Audio Levels (https://www.adorama.com/alc/mastering-audio-levels/); How to set the perfect audio levels for video (https://www.descript.com/blog/article/how-to-set-the-perfect-audio-levels-for-video)
+
+## 2026-12-30 20:08 ET · Google Business Profile, local search and reviews
+- Finding: Google removes a review only if it breaks policy, such as off-topic rants, posts by competitors, staff or family, or unsupported accusations of crime. Disagreeing is not grounds. Reports usually take several days; a refusal allows one appeal, up to 10 reviews per form.
+- Why it matters for JDX: Owners often ask us to "get a bad review taken down".
+- Try this: In Care + Growth, answer each hard review with a calm, specific reply first; report only clear policy breaks and never promise removal.
+- Sources: Report inappropriate reviews on your Business Profile (https://support.google.com/business/answer/4596773?hl=en); Prohibited & restricted content (https://support.google.com/contributionpolicy/answer/7400114?hl=en)
