@@ -469,3 +469,10 @@
 - Why it matters for JDX: A photoreal generated opening scene could quietly cap a Reel's reach.
 - Try this: Label any Reel with a realistic generated scene; suggest adding this check to BRAND.md.
 - Sources: Instagram cracks down on undisclosed realistic AI-generated content (https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/); Instagram will stop recommending unlabelled realistic AI posts (https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations)
+
+
+## 2026-12-31 14:09 ET · Web design and conversion craft
+- Finding: Baymard (Jan. 9, 2024) found 31% of benchmarked stores do not check form fields as people fill them in. It and NN/g (2019, reviewed Dec. 2024) agree: check a field when the person leaves it, not mid-typing, show the message beside that field, and clear it once fixed.
+- Why it matters for JDX: Booking and contact forms that only complain after "Send" lose people.
+- Try this: On every client form, mistype an email and a phone number on a real phone; fix any error that appears late or away from its field.
+- Sources: Usability Testing of Inline Form Validation (https://baymard.com/blog/inline-form-validation); How to Report Errors in Forms (https://www.nngroup.com/articles/errors-forms-design-guidelines/)
