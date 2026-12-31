@@ -476,3 +476,9 @@
 - Why it matters for JDX: Booking and contact forms that only complain after "Send" lose people.
 - Try this: On every client form, mistype an email on a real phone; fix any error that appears late or away from its field.
 - Sources: Usability Testing of Inline Form Validation (https://baymard.com/blog/inline-form-validation); How to Report Errors in Forms (https://www.nngroup.com/articles/errors-forms-design-guidelines/)
+
+## 2026-12-31 16:10 ET · How other agencies position, package and price
+- Finding: What happens to unused care time sits in the fine print. One design studio (page modified Dec. 3, 2026) rolls retainer hours over but counts a 30-minute minimum each day it works. A host's care plans, $79 to $299 a month, include one to three hours that expire monthly.
+- Why it matters for JDX: Owners cannot tell whether paid time was kept, lost or rounded up.
+- Try this: On the care page, state in one line what happens to unused Care time and the smallest unit we count.
+- Sources: Care Plans (https://www.cre8d-design.com/services/care-plans/); Website Care & Support Plans (https://www.bragghost.com/professional/website-care)
