@@ -472,7 +472,7 @@
 
 
 ## 2026-12-31 14:09 ET · Web design and conversion craft
-- Finding: Baymard (Jan. 9, 2024) found 31% of benchmarked stores do not check form fields as people fill them in. It and NN/g (2019, reviewed Dec. 2024) agree: check a field when the person leaves it, not mid-typing, show the message beside that field, and clear it once fixed.
+- Finding: Baymard (Jan. 9, 2024) found 31% of benchmarked stores do not check form fields as people fill them in. It and NN/g (reviewed Dec. 2024) agree: check a field when the person leaves it, show the message beside it, and clear it once fixed.
 - Why it matters for JDX: Booking and contact forms that only complain after "Send" lose people.
-- Try this: On every client form, mistype an email and a phone number on a real phone; fix any error that appears late or away from its field.
+- Try this: On every client form, mistype an email on a real phone; fix any error that appears late or away from its field.
 - Sources: Usability Testing of Inline Form Validation (https://baymard.com/blog/inline-form-validation); How to Report Errors in Forms (https://www.nngroup.com/articles/errors-forms-design-guidelines/)
