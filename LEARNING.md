@@ -484,7 +484,7 @@
 - Sources: Care Plans (https://www.cre8d-design.com/services/care-plans/); Website Care & Support Plans (https://www.bragghost.com/professional/website-care)
 
 ## 2026-12-31 18:08 ET · Motion, sound and storytelling for 15-second videos
-- Finding: A match cut joins two scenes through something shared: a shape, a movement or a sound. Adobe's guide says to plan it ahead and use it sparingly; StudioBinder's (updated Dec. 22, 2026) says the shared element must sit in the same spot in both frames.
+- Finding: A match cut joins two scenes through something shared: a shape, a movement or a sound. Adobe says to plan it and use it sparingly; StudioBinder (updated Dec. 22, 2026) says to keep the shared element in the same spot in both frames.
 - Why it matters for JDX: A matched shape can carry the opening scene into the real site without an effect.
-- Try this: In one Reel, frame a scene object, such as a shop window, exactly where the site's hero image sits, then cut straight across.
+- Try this: In one Reel, frame a shop window exactly where the site's hero image sits, then cut straight across.
 - Sources: Match cut (https://www.adobe.com/creativecloud/video/discover/match-cut.html); Match Cuts & Creative Transitions with Examples (https://www.studiobinder.com/blog/match-cuts/)
