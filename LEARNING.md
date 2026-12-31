@@ -451,3 +451,9 @@
 - Why it matters for JDX: Owners often ask us to "get a bad review taken down".
 - Try this: In Care + Growth, reply calmly to each hard review first; report only clear policy breaks; never promise removal.
 - Sources: Report inappropriate reviews on your Business Profile (https://support.google.com/business/answer/4596773?hl=en); Prohibited & restricted content (https://support.google.com/contributionpolicy/answer/7400114?hl=en)
+
+## 2026-12-31 08:12 ET · Local market
+- Finding: Raritan Crossing, the Route 206 center in Raritan, signed a tanning and wellness salon in March; an Oct. 6 report says it moved from Somerville and opened there in June. A MapQuest listing (stored copy, undated) still gave its old Somerville address.
+- Why it matters for JDX: A shop that moves towns leaves old addresses on listings it does not control.
+- Try this: Shape a "moving day" checklist for Care clients: site, Google profile, map directories, Instagram bio, with redirects from old pages.
+- Sources: Larken Associates welcomes tanning, wellness concept (https://re-nj.com/larken-associates-tanning-wellness-concept-to-somerset-county-retail-center/); Sunbelievable (https://www.mapquest.com/us/new-jersey/sunbelievable-345888210)
