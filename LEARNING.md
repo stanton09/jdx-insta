@@ -500,3 +500,9 @@
 - Why it matters for JDX: Opening dates slip, and events-led shops need pages that change weekly.
 - Try this: On launch pages, say "opening spring" until a date is firm, and give owners an events list they can edit.
 - Sources: Crazy Story Books Coming to Red Bank, N.J. (https://shelf-awareness.com/theshelf/2025-11-26/crazy_story_books_coming_to_red_bank_n.j..html); New Indie Bookstore Embraces Community of Readers in Red Bank (https://tworivertimes.com/new-indie-bookstore-embraces-community-of-readers-in-red-bank/)
+
+## 2027-01-01 10:07 ET · What small local businesses struggle with online
+- Finding: Fresha's December 2025 survey of 200-plus UK beauty and wellness businesses and 500 clients found 30% face cancellations or no-shows once or twice a week; 62% of cancelling clients give under 24 hours' notice, and 22% blame forgetting. Zenoti's 2025 benchmark puts salon no-shows at 3%.
+- Why it matters for JDX: An empty chair is lost income a booking flow can partly prevent.
+- Try this: On client booking flows, send a day-before reminder with a one-tap reschedule link and state the notice window.
+- Sources: Cancellations cost study (https://www.fresha.com/blog/cancellations-cost-study); 2025 Survey data: salon and spa consumer trends (https://www.zenoti.com/thecheckin/salon-spa-booking-communication-trends)
