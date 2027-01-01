@@ -512,3 +512,9 @@
 - Why it matters for JDX: Our frame-one hook line and end card can sit under the caption and buttons.
 - Try this: Add a safe-area overlay to the Reel template; suggest adding this check to BRAND.md.
 - Sources: Instagram Reels, Meta Ads Guide (https://www.facebook.com/business/ads-guide/update/image/instagram-reels); What Is Safe Zone on Instagram? (https://maketecheasier.com/instagram-story-reel-safe-zone)
+
+## 2027-01-01 14:07 ET · Web design and conversion craft
+- Finding: NN/g tested 179 people on six live sites (June 2016): on phones, menus hidden behind an icon were used in 57% of cases, against 86% when some links stayed visible, and tasks ran 15% slower. Its July 2016 follow-up says show four or five top links; otherwise label the icon.
+- Why it matters for JDX: Local shop sites rarely need more than five links.
+- Try this: On phone layouts, keep Menu, Hours, Book and Contact visible instead of a lone hamburger icon.
+- Sources: Hamburger Menus and Hidden Navigation Hurt UX Metrics (https://www.nngroup.com/articles/hamburger-menus/); How to Make Navigation (Even a Hamburger) Discoverable on Mobile (https://www.nngroup.com/articles/find-navigation-mobile-even-hamburger/)
