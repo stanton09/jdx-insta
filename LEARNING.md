@@ -518,3 +518,9 @@
 - Why it matters for JDX: Local shop sites rarely need more than five links.
 - Try this: On phones, keep Menu, Hours, Book and Contact visible, not a lone hamburger icon.
 - Sources: Hamburger Menus and Hidden Navigation Hurt UX Metrics (https://www.nngroup.com/articles/hamburger-menus/); How to Make Navigation (Even a Hamburger) Discoverable on Mobile (https://www.nngroup.com/articles/find-navigation-mobile-even-hamburger/)
+
+## 2027-01-01 16:08 ET · How other agencies position, package and price
+- Finding: Revision rounds are sold by tier. One agency's fixed-price builds ($2,500, $5,000, $7,000) include two, three and four rounds, with later changes at $175 an hour; it does not define a round. Another agency's guide (July 6, 2026) says budget packages usually stop at two.
+- Why it matters for JDX: Owners rarely know what a "round" is until the bill arrives.
+- Try this: On the websites page, say how many review rounds a build includes and define one: a single list of changes, sent once.
+- Sources: Web Design Pricing (https://thedigitalelevator.com/web-design/pricing); Website Design Package Pricing (https://redefineweb.com/blog/website-design-package-pricing/)
