@@ -524,3 +524,9 @@
 - Why it matters for JDX: Owners rarely know what a "round" is until the bill arrives.
 - Try this: On the websites page, say how many review rounds a build includes and define one: a single list of changes, sent once.
 - Sources: Web Design Pricing (https://thedigitalelevator.com/web-design/pricing); Website Design Package Pricing (https://redefineweb.com/blog/website-design-package-pricing/)
+
+## 2027-01-01 18:13 ET · Motion, sound and storytelling for 15-second videos
+- Finding: Broadcast subtitle rules give a floor for on-screen text. A summary of the BBC's guidelines (updated Sept. 6, 2023) allows about 0.3 seconds per word and two lines at most; Rev's outline of Netflix's rules (May 22, 2024) keeps each caption up between five-sixths of a second and seven seconds.
+- Why it matters for JDX: A ten-word hook needs three seconds on screen, a fifth of a 15-second Reel.
+- Try this: In the retention pass, count words per text card and hold each at least 0.3 seconds a word, or cut words.
+- Sources: BBC Subtitling Guidelines (https://clevercast.com/bbc-subtitling-guidelines); Netflix Caption and Subtitle Requirements (https://www.rev.com/resources/netflix-caption-and-subtitle-requirements)
