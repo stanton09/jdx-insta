@@ -496,7 +496,7 @@
 - Sources: Understand Google updates on your Business Profile (https://support.google.com/business/answer/3480441?hl=en); Understand what happens to your Business Profile edits (https://support.google.com/business/answer/3038311?hl=en)
 
 ## 2027-01-01 08:13 ET · Local market
-- Finding: A Red Bank bookstore at 42 Monmouth Street was announced in November 2025 with a March 2026 target; an Aug. 2 profile says it opened May 30. It sells through its own site and a Bookshop.org page, and plans storytimes and book clubs.
+- Finding: A Red Bank bookstore at 42 Monmouth Street was announced in November 2025 with a March 2026 target; an Aug. 2 profile says it opened May 30. It sells via its own site and Bookshop.org, and runs storytimes and book clubs.
 - Why it matters for JDX: Opening dates slip, and events-led shops need pages that change weekly.
-- Try this: On launch pages, use "opening spring" until a date is firm, and give owners an events list they can edit themselves.
+- Try this: On launch pages, say "opening spring" until a date is firm, and give owners an events list they can edit.
 - Sources: Crazy Story Books Coming to Red Bank, N.J. (https://shelf-awareness.com/theshelf/2025-11-26/crazy_story_books_coming_to_red_bank_n.j..html); New Indie Bookstore Embraces Community of Readers in Red Bank (https://tworivertimes.com/new-indie-bookstore-embraces-community-of-readers-in-red-bank/)
