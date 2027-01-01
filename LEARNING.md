@@ -488,3 +488,9 @@
 - Why it matters for JDX: A matched shape can carry the opening scene into the real site without an effect.
 - Try this: In one Reel, frame a shop window exactly where the site's hero image sits, then cut straight across.
 - Sources: Match cut (https://www.adobe.com/creativecloud/video/discover/match-cut.html); Match Cuts & Creative Transitions with Examples (https://www.studiobinder.com/blog/match-cuts/)
+
+## 2026-12-31 20:13 ET · Google Business Profile, local search and reviews
+- Finding: Google can change a profile from customer reports and other public information, including the shop's own website. For some suggested edits the owner is notified and has four days to accept or reject; after that Google may publish it. Google-made changes show in blue in the editor.
+- Why it matters for JDX: An owner who ignores Google emails can end up with hours or details they never chose.
+- Try this: In Care + Growth, check each client's profile weekly for blue fields and pending suggestions, and keep site hours matching.
+- Sources: Understand Google updates on your Business Profile (https://support.google.com/business/answer/3480441?hl=en); Understand what happens to your Business Profile edits (https://support.google.com/business/answer/3038311?hl=en)
