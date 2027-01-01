@@ -508,7 +508,7 @@
 - Sources: Cancellations cost study (https://www.fresha.com/blog/cancellations-cost-study); Salon and spa consumer trends (https://www.zenoti.com/thecheckin/salon-spa-booking-communication-trends)
 
 ## 2027-01-01 12:07 ET · Instagram and short-video craft
-- Finding: Meta's ads guide for Instagram Reels says to keep about 14% of the top, 35% of the bottom and 6% of each side clear of text and logos, since the profile name, caption and buttons sit there. On 1080x1920 that is roughly 270, 670 and 65 pixels. Instagram's editor shows guide lines.
-- Why it matters for JDX: Our frame-one hook line and end card are text, so either can sit under the interface.
-- Try this: Add a safe-area overlay to the Reel template and keep hook and end card inside it; suggest adding this check to BRAND.md.
+- Finding: Meta's ads guide for Instagram Reels says to keep about 14% of the top, 35% of the bottom and 6% of each side clear of text and logos, because the interface sits there. On 1080x1920 that is roughly 270, 670 and 65 pixels.
+- Why it matters for JDX: Our frame-one hook line and end card can sit under the caption and buttons.
+- Try this: Add a safe-area overlay to the Reel template; suggest adding this check to BRAND.md.
 - Sources: Instagram Reels, Meta Ads Guide (https://www.facebook.com/business/ads-guide/update/image/instagram-reels); What Is Safe Zone on Instagram? (https://maketecheasier.com/instagram-story-reel-safe-zone)
