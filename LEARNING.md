@@ -538,7 +538,7 @@
 - Sources: Manage your business attributes (https://support.google.com/business/answer/9049526?hl=en); Edit your Business Profile (https://support.google.com/business/answer/3039617?hl=en)
 
 ## 2027-01-02 08:13 ET · Local market
-- Finding: A first-time owner's Greek taverna took over a closed Italian cafe's unit at Kingsbridge Center in Hillsborough. Patch's Oct. 9, 2025 preview, about a month before opening, already linked its own domain and Instagram; the landlord's lease notice came Jan. 11, 2026 and named neither.
+- Finding: A Greek taverna replaced a closed Italian cafe at Kingsbridge Center in Hillsborough. Patch's Oct. 9, 2025 preview, a month before opening, already linked its domain and Instagram; the landlord's Jan. 11, 2026 lease notice named neither.
 - Why it matters for JDX: Press arrives in waves, and only the first may carry a link.
-- Try this: For a pre-opening client, have the domain and a one-page site live before the first press mention, then ask later outlets to add the link.
-- Sources: Inspired By Family Roots, New Greek Restaurant To Open In Hillsborough (https://new.patch.com/new-jersey/hillsborough/inspired-family-roots-new-greek-restaurant-open-hillsborough); Greek restaurant takes 1,300 sq. ft. in Hillsborough (https://re-nj.com/greek-restaurant-takes-1300-sq-ft-at-larken-owned-retail-office-park-in-hillsborough/)
+- Try this: For pre-opening clients, put the domain and a one-page site live before the first press mention.
+- Sources: New Greek Restaurant To Open In Hillsborough (https://new.patch.com/new-jersey/hillsborough/inspired-family-roots-new-greek-restaurant-open-hillsborough); Greek restaurant takes 1,300 sq. ft. in Hillsborough (https://re-nj.com/greek-restaurant-takes-1300-sq-ft-at-larken-owned-retail-office-park-in-hillsborough/)
