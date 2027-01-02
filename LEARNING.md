@@ -530,3 +530,9 @@
 - Why it matters for JDX: A ten-word hook needs three seconds on screen, a fifth of a 15-second Reel.
 - Try this: In the retention pass, count words per text card and hold each at least 0.3 seconds a word, or cut words.
 - Sources: BBC Subtitling Guidelines (https://clevercast.com/bbc-subtitling-guidelines); Netflix Caption and Subtitle Requirements (https://www.rev.com/resources/netflix-caption-and-subtitle-requirements)
+
+## 2027-01-01 20:07 ET · Google Business Profile, local search and reviews
+- Finding: Google lets owners set factual profile attributes as yes or no, such as Wi-Fi, outdoor seating, cash-only or a wheelchair-accessible entrance (about three feet wide, no steps). Subjective ones come from visitors. Options depend on category and country; edits usually clear in 10 minutes, at most 30 days.
+- Why it matters for JDX: Google says attributes may help a shop appear in searches for those features.
+- Try this: In Care + Growth, go through every attribute with each client once and make the site's accessibility and payment details match.
+- Sources: Manage your business attributes (https://support.google.com/business/answer/9049526?hl=en); Edit your Business Profile (https://support.google.com/business/answer/3039617?hl=en)
